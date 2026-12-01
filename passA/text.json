@@ -714,5 +714,37 @@
    "Four printed lines, lines 2 and 4 indented. In विश्वमस्तु a gap is printed between वि and श्व (spacing, not a word break); recorded joined. The number is printed '॥४५ ॥'. Crops v045_p067.png, v045_l4.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 47,
+  "printed_number": "४६",
+  "kind": "verse",
+  "deva": "त्रिगुणत्रिपरिस्पन्द-द्वन्द्वग्रस्तं जगत्त्रयम् । उद्धर्तुं भवतोऽन्यस्य कस्य शक्तिः कृपाथ वा ॥ ४६ ॥",
+  "scan_page": [
+   69
+  ],
+  "printed_page": "५५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (परिस्पन्द-). A wide space between कस्य and शक्तिः; recorded as one space. Crop v046_p069.png. Scan p. 68 (printed ५४) holds commentary only."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 48,
+  "printed_number": "४७",
+  "kind": "verse",
+  "deva": "दोषोऽपि देव को दोष-स्त्वामाप्तुं यः समास्थितः । गुणोऽपि च गुणः को नु त्वां नाप्तुं यः समास्थितः ॥ ४७ ॥",
+  "scan_page": [
+   70
+  ],
+  "printed_page": "५६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (दोष-). A wide space between गुणोऽपि and च. Crops v047_p070.png, v047_l4.png, v047_naptum_800.png (नाप्तुं: u-sign under प्त clear at 800 dpi)."
+  ],
+  "footnotes": [
+   "Footnote at the foot of the page, keyed to line 3 of the commentary (the line closing the commentary on verse 46): 'पं० ३ ग० पु० इति शब्दात् अनन्तरं ‘यतश्च त्वमेव विश्वानुग्रहीता’ इत्यंशोऽधिको दृश्यते ।'; not part of the root text. Crop fn_p070.png."
+  ]
  }
 ]
