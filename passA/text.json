@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ स्तवचिन्तामणिः । श्रीभट्टनारायणविरचितः ।",
+  "scan_page": [
+   15
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Three printed lines: 'अथ' (small), 'स्तवचिन्तामणिः ।' (large display type), 'श्रीभट्टनारायणविरचितः ।' (small). Crop h_p015_title.png.",
+   "Omitted by scope: the invocation 'ओं नमः स्वात्मामृतवपुषे परमशिवाय ॥' above an ornament; the line 'श्रीक्षेमराजकृतविवृत्युपेतः ।' (it names the commentary); the commentator's three opening verses numbered १-३ (scan p. 15) and his verse ४ (scan p. 16) with their footnotes, all commentary matter. The printed index of root verses (scan p. 11) begins with सुगिरा चित्त॰ as verse १, which confirms that the numbered verses on scan p. 15 are not root verses."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 2,
+  "printed_number": "१",
+  "kind": "verse",
+  "deva": "सुगिरा चित्तहारिण्या पश्यन्त्या दृश्यमानया । जयत्युल्लासितानन्द-महिमा परमेश्वरः ॥ १ ॥",
+  "scan_page": [
+   16
+  ],
+  "printed_page": "२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines in large type, lines 2 and 4 indented; line 3 ends with a hyphen (उल्लासितानन्द-). Crops v001_p016.png, v001_p016_l34.png.",
+   "The ण्य of चित्तहारिण्या is printed with the press's two-part ण."
+  ],
+  "footnotes": []
+ }
+]
