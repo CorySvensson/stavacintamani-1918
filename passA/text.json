@@ -406,5 +406,65 @@
    "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (निःशेष-). In प्रणन्तव्यः and प्रणामो the press's two-part ण is followed directly by न्त and by ा respectively. Crops v025_p047_a.png, v025_p047_b.png, v025_p047_c.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 27,
+  "printed_number": "२६",
+  "kind": "verse",
+  "deva": "मग्नैर्भीमे भवाम्भोधौ निलये दुःखयादसाम् । भक्तिचिन्तामणिं शार्वं ततः प्राप्य न किं जितम् ॥ २६ ॥",
+  "scan_page": [
+   48
+  ],
+  "printed_page": "३४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Wide spaces after निलये and after चिन्तामणिं; recorded as single spaces. The number is printed tight '॥२६॥' (seen whole on the 300 dpi page; at the edge of crop v026_p048.png)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 28,
+  "printed_number": "२७",
+  "kind": "verse",
+  "deva": "निरावरणनिर्द्वन्द्व-निश्चलज्ञानसंपदाम् । ज्ञेयोऽसि किल केऽप्येते ये त्वां जानन्ति धूर्जटे ॥ २७ ॥",
+  "scan_page": [
+   49
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (निर्द्वन्द्व-). The number is printed tight '॥२७॥'. Crop v027_p049.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 29,
+  "printed_number": "२८",
+  "kind": "verse",
+  "deva": "निर्गुणोऽपि गुणज्ञानां ज्ञेय एको जयत्यजः । निष्कामोऽपि प्रकृत्या यः कामनानां परं फलम् ॥ २८ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. The number is printed tight '॥२८॥'. Crop v028_p050.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 30,
+  "printed_number": "२९",
+  "kind": "verse",
+  "deva": "श्रीरत्नामृतलाभाय क्लिष्टं यत्र न कैः सुरैः । तत्क्षीरोददमैश्वर्यं तवैव सहजं विभो ॥ २९ ॥",
+  "scan_page": [
+   51
+  ],
+  "printed_page": "३७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v029_p051.png (first letters of lines 1 and 3 seen whole on the 300 dpi page)."
+  ],
+  "footnotes": []
  }
 ]
