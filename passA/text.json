@@ -329,5 +329,37 @@
   "footnotes": [
    "Footnote at the foot of the page: 'पं० १३ ग० पु० भूमिमुपभोक्तुम् इति पाठः ।' (manuscript ग reads भूमिमुपभोक्तुम्; keyed to the root verse's fourth line). Crop fn_p043.png."
   ]
+ },
+ {
+  "n": 22,
+  "printed_number": "२२",
+  "kind": "verse",
+  "deva": "कः पन्था येन न प्राप्यः का च वाङ्नोच्यसे यया । किं ध्यानं येन न ध्येयः किं वा किं नासि यत्प्रभो ॥ २२ ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "३०",
+  "uncertain": [],
+  "notes": [
+   "sic: the root verse's number is printed २२ (crop v021_number_800.png: two clear २). It is the 21st verse: the commentary on it closes with '॥ २१ ॥' (scan p. 45, top), and the index (scan p. 11) lists it as २१ क: पन्था येन. Expected ॥ २१ ॥. The next verse, अर्चितोऽयमयं, is also numbered २२.",
+   "Four printed lines, lines 2 and 4 indented. The number is printed tight '॥२२॥'. Crops v021_p044_a.png, v021_p044_b.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 23,
+  "printed_number": "२२",
+  "kind": "verse",
+  "deva": "अर्चितोऽयमयं ध्यात एष तोषित इत्ययम् । रसः स्रोतःसहस्रेण त्वयि मे भव वर्धताम् ॥ २२ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crops v022_p045_a.png, v022_p045_b.png, v022_left_600.png (first letters of lines 1 and 3, cut off in the 400 dpi crop).",
+   "स्रो in स्रोतः is the press's old form of स्र."
+  ],
+  "footnotes": []
  }
 ]
