@@ -361,5 +361,50 @@
    "स्रो in स्रोतः is the press's old form of स्र."
   ],
   "footnotes": []
+ },
+ {
+  "n": 24,
+  "printed_number": "२३",
+  "kind": "verse",
+  "deva": "नमो निःशेषधीपत्रि-मालालयमयात्मने । नाथाय स्थाणवे तुभ्यं नागयज्ञोपवीतिने ॥ २३ ॥",
+  "scan_page": [
+   46
+  ],
+  "printed_page": "३२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (पत्रि-). Crops v023_p046_a.png, v023_p046_b.png, v023_p046_c.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 25,
+  "printed_number": "२४",
+  "kind": "verse",
+  "deva": "अज्ञानतिमिरस्यैक-मौषधं संस्मृतिस्तव । भव तत्तत्प्रदानेन प्रसादः क्रियतां मयि ॥ २४ ॥",
+  "scan_page": [
+   47
+  ],
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (स्यैक-). Crops v024_p047_a.png, v024_p047_b.png, v024_p047_c.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 26,
+  "printed_number": "२५",
+  "kind": "verse",
+  "deva": "नम ईशाय निःशेष-पुरुषार्थप्रसाधकः । प्रणन्तव्यः प्रणामोऽपि यदीय इह धीमताम् ॥ २५ ॥",
+  "scan_page": [
+   47
+  ],
+  "printed_page": "३३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (निःशेष-). In प्रणन्तव्यः and प्रणामो the press's two-part ण is followed directly by न्त and by ा respectively. Crops v025_p047_a.png, v025_p047_b.png, v025_p047_c.png."
+  ],
+  "footnotes": []
  }
 ]
