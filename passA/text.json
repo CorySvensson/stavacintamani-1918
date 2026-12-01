@@ -543,5 +543,67 @@
    "Four printed lines, lines 2 and 4 indented. The number is printed tight '॥३४॥'. Crop v034_p055.png (first letters of lines 1 and 3 seen whole on the 300 dpi page)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 36,
+  "printed_number": "३५",
+  "kind": "verse",
+  "deva": "भ्रमो न लभ्यते यस्य भ्रान्तान्तःकरणैरपि । दूरगैरपि यस्यान्तो दुर्गमस्तं स्तुमो मृडम् ॥ ३५ ॥",
+  "scan_page": [
+   57
+  ],
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. The number is printed tight '॥३५॥'. Crops v035_p057.png, v035_p057_l34.png, v035_p057_l4.png. Scan p. 56 (printed ४२) holds commentary only."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 37,
+  "printed_number": "३६",
+  "kind": "verse",
+  "deva": "नमः स्तुतौ स्मृतौ ध्याने दर्शने स्पर्शने तथा । प्राप्तौ चानन्दवृन्दाय दयिताय कपर्दिने ॥ ३६ ॥",
+  "scan_page": [
+   58
+  ],
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v036_p058.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 38,
+  "printed_number": "३७",
+  "kind": "verse",
+  "deva": "किं स्मयेनेति मत्वापि मनसा परमेश्वर । स्मयेन त्वन्मयोऽस्मीति मामि नात्मनि किं मुदा ॥ ३७ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "४५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v037_p059.png."
+  ],
+  "footnotes": [
+   "Footnote on this page, keyed to line 3 of the commentary: 'पं० ३ क० पु० तदन्तरभाविनि इति पाठः ।'; not part of the root text. Crop fn_p059.png."
+  ]
+ },
+ {
+  "n": 39,
+  "printed_number": "३८",
+  "kind": "verse",
+  "deva": "चिन्तयित्वापि कर्तव्य-कोटीश्चित्तस्य चापलात् । विश्राम्यन्भव भावत्क-चित्तानन्दे रमे भृशम् ॥ ३८ ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "४६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (कर्तव्य-, भावत्क-). Crops v038_p060.png, v038_p060_l4.png."
+  ],
+  "footnotes": []
  }
 ]
