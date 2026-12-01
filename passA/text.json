@@ -746,5 +746,54 @@
   "footnotes": [
    "Footnote at the foot of the page, keyed to line 3 of the commentary (the line closing the commentary on verse 46): 'पं० ३ ग० पु० इति शब्दात् अनन्तरं ‘यतश्च त्वमेव विश्वानुग्रहीता’ इत्यंशोऽधिको दृश्यते ।'; not part of the root text. Crop fn_p070.png."
   ]
+ },
+ {
+  "n": 49,
+  "printed_number": "४७",
+  "kind": "verse",
+  "deva": "रागोऽप्यस्तु जगन्नाथ मम त्वय्येव यः स्थितः । लोभायापि नमस्तस्मै त्वल्लाभालम्बनाय मे ॥ ४७ ॥",
+  "scan_page": [
+   71
+  ],
+  "printed_page": "५७",
+  "uncertain": [],
+  "notes": [
+   "sic: printed ॥४७॥ again (the previous verse, दोषोऽपि देव, is also ४७). This is the 48th verse: the next verse is printed ४८, and the commentary on this verse ends '॥ ४७ ॥' as well, so the press repeats ४७; the index (scan p. 12) should be checked in the comparison stage. Expected ॥ ४८ ॥ by position.",
+   "Four printed lines, lines 2 and 4 indented. A wide space between लोभायापि and नमस्तस्मै. Crop v048_p071.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 50,
+  "printed_number": "४८",
+  "kind": "verse",
+  "deva": "अहो महदिदं कर्म देव त्वद्भावनात्मकम् । आब्रह्मक्रिमि यस्मिन्नो मुक्तयेऽधिक्रियेत कः ॥ ४८ ॥",
+  "scan_page": [
+   71
+  ],
+  "printed_page": "५७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v049_p071.png.",
+   "क्रिमि is printed (not कृमि)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 51,
+  "printed_number": "४९",
+  "kind": "verse",
+  "deva": "आरम्भः सर्वकार्याणां पर्यन्तः सर्वकर्मणाम् । तदन्तर्वृत्तयश्चित्रा-स्तवैवेश धियः पथि ॥ ४९ ॥",
+  "scan_page": [
+   72
+  ],
+  "printed_page": "५८",
+  "uncertain": [
+   "The mark at the end of line 3 (after चित्रा) is a raised dot, not a full hyphen (worn hyphen); treated as a line-end hyphen."
+  ],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v050_p072.png."
+  ],
+  "footnotes": []
  }
 ]
