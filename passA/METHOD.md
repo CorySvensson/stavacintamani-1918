@@ -12,4 +12,4 @@
 ## Decision log
 - The numbered verses on scan p. 15 are the commentator's (the printed index starts the root text with सुगिरा चित्त॰); omitted by scope, noted in record 1.
 - Verse records 22-23: two consecutive root verses are both printed ॥ २२ ॥ (scan pp. 44, 45). The first is the 21st verse (its commentary ends ॥ २१ ॥; index entry २१); recorded as printed with a sic note.
-- Record 49: printed ॥४७॥ for the 48th verse (४७ appears twice, scan pp. 70, 71); recorded as printed with a sic note. Records 22-23: २२ appears twice (scan pp. 44, 45). From record 23 to 48 the printed numbers therefore run one behind the verse count; from record 50 they agree again with the count minus one (heading = record 1).
+- Printed verse numbers vs position (record n = verse n-1): verses 1-20 printed 1-20; verse 21 printed २२ (one ahead; sic); verses 22-47 printed 22-47; verse 48 printed ४७ (repeat; sic); from verse 49 the print runs one behind (verse 49 printed ४८, verse 50 printed ४९, ...). Printed numbers are recorded exactly as printed; the shift is to be checked against the printed index (scan pp. 11-13) at the comparison stage.
