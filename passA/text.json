@@ -154,5 +154,37 @@
    "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (संभार-). Crops v009_p031.png, v009_l1_top.png (anusvāra of सं), v009_jagac_800.png (ग with its own stem, then the च्चि ligature)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 11,
+  "printed_number": "१०",
+  "kind": "verse",
+  "deva": "मायाजलोदरात्सम्य-गुद्धृत्य विमलीकृतम् । शिवज्ञानं स्वतो दुग्धं देह्येहि हरहंस नः ॥ १० ॥",
+  "scan_page": [
+   33
+  ],
+  "printed_page": "१९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (सम्य-). Crops v010_p033_l1.png, v010_p033_l12.png, v010_p033.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 12,
+  "printed_number": "११",
+  "kind": "verse",
+  "deva": "षट्प्रमाणीपरिच्छेद-भेदयोगेऽप्यभेदिने । परमार्थैकभावाय बलिं यामो भवाय ते ॥ ११ ॥",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "२०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (परिच्छेद-). Crops v011_p034_l12.png, v011_p034.png."
+  ],
+  "footnotes": [
+   "Footnote at the foot of the page, keyed to line 14: 'पं० १४ क० पु० भेदयोगेऽप्ययोगिने इति पाठः ।' (the manuscript क reads भेदयोगेऽप्ययोगिने)."
+  ]
  }
 ]
