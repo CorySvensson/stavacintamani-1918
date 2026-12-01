@@ -295,5 +295,39 @@
    "Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (सर्गसंहार-, सामर्थ्य-). A wide space before the closing number, printed '॥१८ ॥'. Crops v018_p041_l1.png, v018_p041_a.png, v018_p041_b.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 20,
+  "printed_number": "१९",
+  "kind": "verse",
+  "deva": "व्यतीतगुणयोगस्य मुख्यध्येयस्य धूर्जटेः । नामापि ध्यायतां ध्यानैः किमन्यालम्बनैः फलम् ॥ १९ ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. The number is printed tight '॥१९॥'. ख्य and व्य are the press's single-glyph forms. Crops v019_p042_a.png, v019_p042_b.png, v019_mukhya_800.png."
+  ],
+  "footnotes": [
+   "Footnote on this page, keyed to line 6 of the commentary: 'पं० ६ क० पु० तत्त्वार्थशून्यम् इति पाठः ।'; not part of the root text."
+  ]
+ },
+ {
+  "n": 21,
+  "printed_number": "२०",
+  "kind": "verse",
+  "deva": "नमो नमः शिवायेति मन्त्रसामर्थ्यमाश्रिताः । श्लाघ्यास्ते शाम्भवीं भूति-मुपभोक्तुं य उद्यताः ॥ २० ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "२९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (भूति-). A wide space before the daṇḍa after माश्रिताः, and between शाम्भवीं and भूति-; recorded as single spaces. Crops v020_p043_a.png, v020_p043_b.png."
+  ],
+  "footnotes": [
+   "Footnote at the foot of the page: 'पं० १३ ग० पु० भूमिमुपभोक्तुम् इति पाठः ।' (manuscript ग reads भूमिमुपभोक्तुम्; keyed to the root verse's fourth line). Crop fn_p043.png."
+  ]
  }
 ]
