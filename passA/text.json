@@ -263,5 +263,37 @@
    "Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (विस्तीर्ण-, फलोत्पाद-). Crops v016_p039.png, v016_p039_l34.png, v016_p039_l4.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 18,
+  "printed_number": "१७",
+  "kind": "verse",
+  "deva": "वाङ्मनःकायकर्माणि विनियोज्य त्वयि प्रभो । त्वन्मयीभूय निर्द्वन्द्वाः कच्चित्स्यामापि कर्हिचित् ॥ १७ ॥",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "२६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. A wide space between त्वन्मयीभूय and निर्द्वन्द्वाः; recorded as one space. The number is printed tight '॥१७॥'. Crops v017_p040_a.png, v017_p040_b.png."
+  ],
+  "footnotes": [
+   "Footnote at the foot of the page: 'पं० ११ ग० पु० विनिवेश्य इति पाठः ।' (manuscript ग reads विनिवेश्य for विनियोज्य; line 11 of the page is the root verse's second line). Crop fn_p040.png."
+  ]
+ },
+ {
+  "n": 19,
+  "printed_number": "१८",
+  "kind": "verse",
+  "deva": "जगतां सर्गसंहार-तत्तद्धितनियुक्तिषु । अनन्यापेक्षसामर्थ्य-शालिने शूलिने नमः ॥ १८ ॥",
+  "scan_page": [
+   41
+  ],
+  "printed_page": "२७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (सर्गसंहार-, सामर्थ्य-). A wide space before the closing number, printed '॥१८ ॥'. Crops v018_p041_l1.png, v018_p041_a.png, v018_p041_b.png."
+  ],
+  "footnotes": []
  }
 ]
