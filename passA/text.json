@@ -652,5 +652,67 @@
    "Four printed lines, lines 2 and 4 indented. Crops v041_p064.png, v041_l1.png (line 1)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 43,
+  "printed_number": "४२",
+  "kind": "verse",
+  "deva": "नमो निरुपकार्याय त्रैलोक्यैकोपकारिणे । सर्वस्य स्पृहणीयाय निःस्पृहाय कपर्दिने ॥ ४२ ॥",
+  "scan_page": [
+   65
+  ],
+  "printed_page": "५१",
+  "uncertain": [
+   "निरुपकार्याय: the type is damaged (crop v042_nirupa_800.png): after नि the conjunct looks like रु with a smudged hook, then प, then a broken क, then ार्या with the repha visible, then a य with a stray dot after it. Read निरुपकार्याय from the letters that are clear; the commentary on this verse explains it as 'निरुपकार्याय' (scan p. 65, commentary line 2), which agrees. Not settled from the root verse alone."
+  ],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. A wide space before the closing number. Crops v042_p065.png, v042_l4.png, v042_nirupa_800.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 44,
+  "printed_number": "४३",
+  "kind": "verse",
+  "deva": "अहो क्षेत्रज्ञता सेयं कार्याय महते सताम् । ययानन्तफलां भक्तिं वपन्ति त्वय्यमी प्रभो ॥ ४३ ॥",
+  "scan_page": [
+   66
+  ],
+  "printed_page": "५२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. क्ष is the press's old form. Crop v043_p066.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 45,
+  "printed_number": "४४",
+  "kind": "verse",
+  "deva": "महतीयमहो माया तव मायिन्ययावृतः । त्वद्ध्याननिधिलाभेऽपि मुग्धो लोकः श्लथायते ॥ ४४ ॥",
+  "scan_page": [
+   67
+  ],
+  "printed_page": "५३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. A wide space before the closing ॥. Crops v044_p067.png, v044_l4.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 46,
+  "printed_number": "४५",
+  "kind": "verse",
+  "deva": "आरम्भे भव सर्वत्र कर्म वा करणादि वा । विश्वमस्तु स्वतन्त्रस्तु कर्ता तत्रैकको भवान् ॥ ४५ ॥",
+  "scan_page": [
+   67
+  ],
+  "printed_page": "५३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. In विश्वमस्तु a gap is printed between वि and श्व (spacing, not a word break); recorded joined. The number is printed '॥४५ ॥'. Crops v045_p067.png, v045_l4.png."
+  ],
+  "footnotes": []
  }
 ]
