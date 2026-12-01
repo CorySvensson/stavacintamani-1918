@@ -30,5 +30,68 @@
    "The ण्य of चित्तहारिण्या is printed with the press's two-part ण."
   ],
   "footnotes": []
+ },
+ {
+  "n": 3,
+  "printed_number": "२",
+  "kind": "verse",
+  "deva": "यः स्फीतः श्रीदयाबोध-परमानन्दसंपदा । विद्योद्योतितमाहात्म्यः स जयत्यपराजितः ॥ २ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (श्रीदयाबोध-). Crop v002_p020.png.",
+   "विद्योद्योतित-: the first द्य is the stacked ligature, the second is written with half द; two letters द्य in all."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 4,
+  "printed_number": "३",
+  "kind": "verse",
+  "deva": "प्रसरद्बिन्दुनादाय शुद्धामृतमयात्मने । नमोऽनन्तप्रकाशाय शंकरक्षीरसिन्धवे ॥ ३ ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crops v003_p021.png, v003_prasarad_800.png.",
+   "द्बि: द stacked over ब; the lower letter has the inner diagonal of ब (compare बोध in verse 2), so not व. क्ष is the press's old form."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 5,
+  "printed_number": "४",
+  "kind": "verse",
+  "deva": "द्विष्मस्त्वां त्वां स्तुमस्तुभ्यं मन्त्रयामोऽम्बिकापते । अतिवाल्लभ्यतः साधु विश्वङ्नो धृतवानसि ॥ ४ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "१०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v004_p024.png.",
+   "विश्वङ्नो: ङ with न stacked below (ङ्न ligature)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 6,
+  "printed_number": "५",
+  "kind": "verse",
+  "deva": "संहृतस्पर्शयोगाय संपूर्णामृतसूतये । वियन्मायास्वरूपाय विभवे शंभवे नमः ॥ ५ ॥",
+  "scan_page": [
+   27
+  ],
+  "printed_page": "१३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v005_p027.png (the verse number ५ is at the crop's right edge; seen whole at 300 dpi)."
+  ],
+  "footnotes": []
  }
 ]
