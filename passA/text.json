@@ -620,5 +620,37 @@
    "Four printed lines, lines 2 and 4 indented. A wide space between सूक्ष्मोऽसि and चेत्; recorded as one space. Crop v039_p062.png. Scan p. 61 (printed ४७) holds commentary only."
   ],
   "footnotes": []
+ },
+ {
+  "n": 41,
+  "printed_number": "४०",
+  "kind": "verse",
+  "deva": "वाच्य एषां त्वमेवेति नाभविष्यदिदं यदि । कः क्लेशं देव वाग्जाले-ष्वकरिष्यत्सुधीस्तदा ॥ ४० ॥",
+  "scan_page": [
+   63
+  ],
+  "printed_page": "४९",
+  "uncertain": [
+   "नाभविष्यदिदं यदि: a small mark (a speck or a broken stroke) sits between the anusvāra of दं and य, above the line; read as a speck, not a letter."
+  ],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (वाग्जाले-). Crop v040_p063.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 42,
+  "printed_number": "४१",
+  "kind": "verse",
+  "deva": "क्रमेण कर्मणा केन कया वा प्रज्ञया प्रभो । दृश्योऽसीत्युपदेशेन प्रसादः क्रियतां मम ॥ ४१ ॥",
+  "scan_page": [
+   64
+  ],
+  "printed_page": "५०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crops v041_p064.png, v041_l1.png (line 1)."
+  ],
+  "footnotes": []
  }
 ]

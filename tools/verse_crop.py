@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image
 p, yv, n, name = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
 im = Image.open(f'passA/pages/p-{p:03d}.png').convert('L'); a = np.asarray(im) < 140
-y0 = max(0, int(yv * 1.5) - 40)
+y0 = max(0, int(yv * 1.5 * 1538 / 2000) - 40)   # Y_VIEW is read off the pair view as displayed (2000 px wide)
 rows = a[:, 120:-120].sum(1) > 3
 # find first ink row at or after y0
 y = y0
