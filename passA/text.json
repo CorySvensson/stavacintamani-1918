@@ -233,5 +233,35 @@
    "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (भयोच्छेद-). The number is printed tight: '॥१४॥'. Crop v014_p037.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 16,
+  "printed_number": "१५",
+  "kind": "verse",
+  "deva": "यावज्जीवं जगन्नाथ कर्तव्यमिदमस्तु नः । त्वत्प्रसादात्त्वदेकाग्र-मनस्कत्वेन या स्थितिः ॥ १५ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "२४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (त्वदेकाग्र-). A wide space before the first daṇḍa; the number is printed tight '॥१५॥'. Crops v015_p038.png, v015_p038_l34.png, v015_p038_l4.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 17,
+  "printed_number": "१६",
+  "kind": "verse",
+  "deva": "शाखासहस्रविस्तीर्ण-वेदागममयात्मने । नमोऽनन्तफलोत्पाद-कल्पवृक्षाय शंभवे ॥ १६ ॥",
+  "scan_page": [
+   39
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (विस्तीर्ण-, फलोत्पाद-). Crops v016_p039.png, v016_p039_l34.png, v016_p039_l4.png."
+  ],
+  "footnotes": []
  }
 ]
