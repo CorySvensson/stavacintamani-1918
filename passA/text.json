@@ -93,5 +93,66 @@
    "Four printed lines, lines 2 and 4 indented. Crop v005_p027.png (the verse number ५ is at the crop's right edge; seen whole at 300 dpi)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 7,
+  "printed_number": "६",
+  "kind": "verse",
+  "deva": "भिन्नेष्वपि न भिन्नं य-च्छिन्नेष्वच्छिन्नमेव च । नमामः सर्वसामान्यं रूपं तत्पारमेश्वरम् ॥ ६ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (य-). A wide space is printed before the daṇḍa after च; recorded as one space. Crop v006_p028.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 8,
+  "printed_number": "७",
+  "kind": "verse",
+  "deva": "प्रणवोर्ध्वार्धमात्रातोऽ-प्यणवे महते पुनः । ब्रह्माण्डादपि नैर्गुण्य-गुणाय स्थाणवे नमः ॥ ७ ॥",
+  "scan_page": [
+   29
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (मात्रातोऽ-, नैर्गुण्य-). Crop v007_p029.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 9,
+  "printed_number": "८",
+  "kind": "verse",
+  "deva": "ब्रह्माण्डगर्भिणीं व्योम-व्यापिनः सर्वतोगतेः । परमेश्वरहंसस्य शक्तिं हंसीमिव स्तुमः ॥ ८ ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "१६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (व्योम-). व्य is the press's older single glyph. Crop v008_p030.png (number ८ at the crop edge; whole at 300 dpi).",
+   "Omitted below: a commentary quotation in small type, 'शिवो धर्मेण हंसस्तु ...'."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 10,
+  "printed_number": "९",
+  "kind": "verse",
+  "deva": "निरुपादानसंभार-मभित्तावेव तन्वते । जगच्चित्रं नमस्तस्मै कलाश्लाघ्याय शूलिने ॥ ९ ॥",
+  "scan_page": [
+   31
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (संभार-). Crops v009_p031.png, v009_l1_top.png (anusvāra of सं), v009_jagac_800.png (ग with its own stem, then the च्चि ligature)."
+  ],
+  "footnotes": []
  }
 ]
