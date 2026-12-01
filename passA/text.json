@@ -466,5 +466,82 @@
    "Four printed lines, lines 2 and 4 indented. Crop v029_p051.png (first letters of lines 1 and 3 seen whole on the 300 dpi page)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 31,
+  "printed_number": "३०",
+  "kind": "verse",
+  "deva": "नमो भक्त्या नृणां मुक्त्यै भवते भव तेऽवते । स्मृत्या नुत्या च ददते शंभवे शं भवेऽभवे ॥ ३० ॥",
+  "scan_page": [
+   52
+  ],
+  "printed_page": "३८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v030_p052.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 32,
+  "printed_number": "३१",
+  "kind": "verse",
+  "deva": "सर्वज्ञः सर्वकृत्सर्व-मसीति ज्ञानशालिनाम् । वेद्यं किं कर्म वा नाथ नानन्त्याय त्वयार्प्यते ॥ ३१ ॥",
+  "scan_page": [
+   53
+  ],
+  "printed_page": "३९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (सर्व-). Crops v031_p053.png, v031_l1_left.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 33,
+  "printed_number": "३२",
+  "kind": "verse",
+  "deva": "इच्छाया एव यस्येयत् फलं लोकत्रयात्मकम् । तस्य ते नाथ कार्याणां को वेत्ति कियती गतिः ॥ ३२ ॥",
+  "scan_page": [
+   54
+  ],
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. The number is printed tight '॥३२॥'. Crops v032_p054.png, v032_l4.png."
+  ],
+  "footnotes": [
+   "Footnote at the foot of the page: 'पं० १ क० पु० यस्येदं फलम् इति पाठः ।' (manuscript क reads यस्येदं फलम्; line 1 of the page is this verse's first line). Crop fn_p054.png."
+  ]
+ },
+ {
+  "n": 34,
+  "printed_number": "३३",
+  "kind": "verse",
+  "deva": "ब्रह्मादयोऽपि तद्यस्य कर्मसोपानमालया । उपर्युपरि धावन्ति लब्धुं धाम नमामि तम् ॥ ३३ ॥",
+  "scan_page": [
+   54
+  ],
+  "printed_page": "४०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. The number is printed tight '॥३३॥'. Crop v033_p054.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 35,
+  "printed_number": "३४",
+  "kind": "verse",
+  "deva": "अयं ब्रह्मा महेन्द्रोऽयं सूर्याचन्द्रमसाविमौ । इति शक्तिलता यस्य पुष्पिता पात्वसौ भवः ॥ ३४ ॥",
+  "scan_page": [
+   55
+  ],
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. The number is printed tight '॥३४॥'. Crop v034_p055.png (first letters of lines 1 and 3 seen whole on the 300 dpi page)."
+  ],
+  "footnotes": []
  }
 ]
