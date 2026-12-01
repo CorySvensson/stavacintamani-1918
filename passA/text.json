@@ -186,5 +186,52 @@
   "footnotes": [
    "Footnote at the foot of the page, keyed to line 14: 'पं० १४ क० पु० भेदयोगेऽप्ययोगिने इति पाठः ।' (the manuscript क reads भेदयोगेऽप्ययोगिने)."
   ]
+ },
+ {
+  "n": 13,
+  "printed_number": "१२",
+  "kind": "verse",
+  "deva": "अपि पश्येम गम्भीरां परेण ज्योतिषाभितः । उन्मृष्टतमसं रम्या-मन्तर्भव भवद्गुहाम् ॥ १२ ॥",
+  "scan_page": [
+   36
+  ],
+  "printed_page": "२२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (रम्या-). Crop v012_p036.png (verse number at the edge; whole on the 300 dpi page)."
+  ],
+  "footnotes": [
+   "Footnote on this page, keyed to line 15 of the commentary (not to the root verse): 'पं० १५ क० पु० प्रमात्रैकात्म्येन अपि नाम इति पाठः ।'; not part of the root text."
+  ]
+ },
+ {
+  "n": 14,
+  "printed_number": "१३",
+  "kind": "verse",
+  "deva": "नमस्तेभ्योऽपि ये सोम-कलाकलितशेखरम् । नाथं स्वप्नेऽपि पश्यन्ति परमानन्ददायिनम् ॥ १३ ॥",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (सोम-). Crop v013_p037.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 15,
+  "printed_number": "१४",
+  "kind": "verse",
+  "deva": "भगवन्भव भावत्कं भावं भावयितुं रुचिः । पुनर्भवभयोच्छेद-दक्षा कस्मै न रोचते ॥ १४ ॥",
+  "scan_page": [
+   37
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (भयोच्छेद-). The number is printed tight: '॥१४॥'. Crop v014_p037.png."
+  ],
+  "footnotes": []
  }
 ]
