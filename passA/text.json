@@ -1324,5 +1324,83 @@
    "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (माणिक्य-). Crop v095_p105.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 97,
+  "printed_number": "९५",
+  "kind": "verse",
+  "deva": "सर्वविभ्रमनिर्मोक-निष्कम्पममृतह्रदम् । भवज्ज्ञानाम्बुधेर्मध्य-मध्यासीयापि धूर्जटे ॥ ९५ ॥",
+  "scan_page": [
+   106
+  ],
+  "printed_page": "१०२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (निर्मोक-, मध्य-). Crop v096_p106.png.",
+   "ह्रदम्: the ह ligature has a closed bowl with a short inner stroke (ह्र), unlike the open curl of हृ in verse 59 (both checked at 1200 dpi)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 98,
+  "printed_number": "९६",
+  "kind": "verse",
+  "deva": "चित्रं यच्चित्रदृष्टोऽपि मनोरथगतोऽपि वा । परमार्थफलं नाथ परिपूर्णं प्रयच्छसि ॥ ९६ ॥",
+  "scan_page": [
+   107
+  ],
+  "printed_page": "१०३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v097_p107.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 99,
+  "printed_number": "९७",
+  "kind": "verse",
+  "deva": "को गुणैरधिकस्त्वत्तः त्वत्तः को निर्गुणोऽधिकः । इति नाथ नुमः किं त्वां किं निन्दामो न मन्महे ॥ ९७ ॥",
+  "scan_page": [
+   108
+  ],
+  "printed_page": "१०४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v098_p108.png.",
+   "गुणैरधिक: the stroke after र is the stem of the ि of धि, not ā (1000 dpi). The pāda boundary त्वत्तः त्वत्तः is printed with visarga before त्व, as recorded."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 100,
+  "printed_number": "९८",
+  "kind": "verse",
+  "deva": "कीर्तनेऽप्यमृतौघस्य यत्प्रसक्तेः फलं तव । तत्पातुमपि कोऽन्योऽलं किमु दातुं जगत्पते ॥ ९८ ॥",
+  "scan_page": [
+   109
+  ],
+  "printed_page": "१०५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v099_p109.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 101,
+  "printed_number": "९९",
+  "kind": "verse",
+  "deva": "निःशेषप्रार्थनीयार्थ-सार्थसिद्धिनिधानतः । त्वत्तस्त्वद्भक्तिमेवाप्तुं प्रार्थये नाथ सर्वथा ॥ ९९ ॥",
+  "scan_page": [
+   110
+  ],
+  "printed_page": "१०६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (अर्थ-). Crop v100_p110.png.",
+   "Layout: from scan p. 110 the running heads are swapped (verso क्षेमराजाचार्य॰, recto स्तवचिन्तामणिः); no effect on the verses."
+  ],
+  "footnotes": []
  }
 ]
