@@ -1247,5 +1247,82 @@
    "GAP IN THE SCAN: scan p. 101 is printed page ८७ and scan p. 102 is printed page ९८. Printed pages 88-97 are not in source/scan.pdf (running heads of scan pp. 100-166 checked; they do not occur later out of order). Scan p. 102 opens with the end of the commentary on printed verse ८९ ('... ॥ ८९ ॥'), so the root verses printed ७८ to ८९ (twelve verses, if the print numbers them without a further slip) are not transcribed in Pass A. Under PROTOCOL rule 1 these pages may come only from the second scan, by a dated amendment; record numbers 80-91 are left free for them. Records from printed ९० on are numbered on the assumption of twelve missing verses (record n = printed number + 2); this must be checked when the missing pages are read."
   ],
   "footnotes": []
+ },
+ {
+  "n": 92,
+  "printed_number": "९०",
+  "kind": "verse",
+  "deva": "अहो निसर्गगम्भीरो घोरः संसारसागरः । अहो तत्तरणोपायः परः कोऽपि महेश्वरः ॥ ९० ॥",
+  "scan_page": [
+   102
+  ],
+  "printed_page": "९८",
+  "uncertain": [],
+  "notes": [
+   "First verse after the scan gap (see record 79.5); record number assumes twelve verses (printed ७८-८९) in the missing pages. Four printed lines, lines 2 and 4 indented. Crop v091_p102.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 93,
+  "printed_number": "९१",
+  "kind": "verse",
+  "deva": "नमः कृतकृतान्तान्त तुभ्यं मदनमर्दिने । मस्तकन्यस्तगंगाय यथायुक्तार्थकारिणे ॥ ९१ ॥",
+  "scan_page": [
+   103
+  ],
+  "printed_page": "९९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v092_p103.png. गंगाय is printed with anusvāra."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 94,
+  "printed_number": "९२",
+  "kind": "verse",
+  "deva": "ऐश्वर्यज्ञानवैराग्य-धर्मेभ्योऽप्युपरि स्थितिम् । नाथ प्रार्थयमानानां त्वदृते का परा गतिः ॥ ९२ ॥",
+  "scan_page": [
+   103
+  ],
+  "printed_page": "९९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (वैराग्य-). Crop v093_p103.png.",
+   "धर्मेभ्यो: one e-stroke plus the repha over म (1200 dpi), not ऐ."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 95,
+  "printed_number": "९३",
+  "kind": "verse",
+  "deva": "त्वय्यनिच्छति कः शंभो शक्तः कुब्जयितुं तृणम् । त्वदिच्छानुगृहीतस्तु वहेद्ब्राह्मीं धुरं न कः ॥ ९३ ॥",
+  "scan_page": [
+   104
+  ],
+  "printed_page": "१००",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v094_p104.png.",
+   "कुब्जयितुं: the stroke after ज is the stem of the ि of यि, not ā (1000 dpi)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 96,
+  "printed_number": "९४",
+  "kind": "verse",
+  "deva": "हरप्रणतिमाणिक्य-मुकुटोत्कटमस्तकाः । नमेयुः कं परं कं वा नमयेयुर्न धीधनाः ॥ ९४ ॥",
+  "scan_page": [
+   105
+  ],
+  "printed_page": "१०१",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (माणिक्य-). Crop v095_p105.png."
+  ],
+  "footnotes": []
  }
 ]
