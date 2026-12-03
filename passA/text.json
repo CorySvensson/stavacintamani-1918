@@ -1478,5 +1478,83 @@
    "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (ज्योति-). Crop v105_p114.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 107,
+  "printed_number": "१०५",
+  "kind": "verse",
+  "deva": "मन्ये न्यस्तपदः सोऽपि क्षेम्ये मोक्षस्य वर्त्मनि । मनोरथः स्थितो यस्य सेविष्ये शिवमित्ययम् ॥ १०५ ॥",
+  "scan_page": [
+   115
+  ],
+  "printed_page": "१११",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v106_p115.png. क्षेम्ये and मोक्षस्य with the old-style क्ष."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 108,
+  "printed_number": "१०६",
+  "kind": "verse",
+  "deva": "स्थित्युत्पत्तिलयैर्लोक-त्रयस्योपक्रियास्विह । एकैवेश भवच्छक्तिः स्वतन्त्रं तन्त्रमीक्षते ॥ १०६ ॥",
+  "scan_page": [
+   116
+  ],
+  "printed_page": "११२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (लोक-). Crop v107_p116.png. ईक्षते with the old-style क्ष."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 109,
+  "printed_number": "१०७",
+  "kind": "verse",
+  "deva": "त्रिलोक्यामिह कस्त्रात-स्त्रिताप्या नोपतापितः । तस्मै नमोस्तु ते यस्त्वं तन्निर्वाणामृतह्रदः ॥ १०७ ॥",
+  "scan_page": [
+   117
+  ],
+  "printed_page": "११३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (त्रात-). Crop v108_p117.png.",
+   "sic: नमोस्तु is printed without avagraha (1000 dpi). ह्रदः with the ह्र ligature (closed bowl, inner stroke), as in verse 95."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 110,
+  "printed_number": "१०८",
+  "kind": "verse",
+  "deva": "कृत्रिमापि भवद्भक्ति-रकृत्रिमफलोदया । निश्छद्मा चेद्भवेदेषा किंफलेति त्वयोच्यताम् ॥ १०८ ॥",
+  "scan_page": [
+   118
+  ],
+  "printed_page": "११४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (भक्ति-). Crop v109_p118.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 111,
+  "printed_number": "१०९",
+  "kind": "verse",
+  "deva": "तच्चक्षुरीक्ष्यसे येन सा गतिर्गम्यसे यया । फलं तदज जातं य-त्वत्कथाकल्पपादपात् ॥ १०९ ॥",
+  "scan_page": [
+   119
+  ],
+  "printed_page": "११५",
+  "uncertain": [
+   "Line 4 begins with a त्व-shaped akṣara after the line-end hyphen of य-; it carries a small extra tail at its lower left (1200 dpi). Read as त्व as printed; whether the press meant त्त्व (यत्त्वत्कथा) is left for the comparison stage."
+  ],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (य-). Crop v110_p119.png. चक्षु and ईक्ष्यसे with the old-style क्ष."
+  ],
+  "footnotes": []
  }
 ]
