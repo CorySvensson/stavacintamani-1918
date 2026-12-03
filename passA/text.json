@@ -1183,5 +1183,69 @@
    "Four printed lines, lines 2 and 4 indented. Crop v075_p097.png. Printed '॥७४॥' closing without inner space."
   ],
   "footnotes": []
+ },
+ {
+  "n": 77,
+  "printed_number": "७५",
+  "kind": "verse",
+  "deva": "किमन्यैर्बन्धुभिः किं च सुहृद्भिः स्वामिभिस्तथा । सर्वस्थाने ममेश त्वं य उद्धर्ता भवार्णवात् ॥ ७५ ॥",
+  "scan_page": [
+   99
+  ],
+  "printed_page": "८५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v076_p099.png.",
+   "उद्धर्ता: the subscript under द has the left nib of ध (1000 dpi)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 78,
+  "printed_number": "७६",
+  "kind": "verse",
+  "deva": "जयन्ति मोहमायादि-मलसंक्षालनक्षमाः । शैवयोगबलाकृष्टा दिव्यपीयूषविप्रुषः ॥ ७६ ॥",
+  "scan_page": [
+   99
+  ],
+  "printed_page": "८५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (आदि-). Crop v077_p099.png.",
+   "संक्षालन and क्षमाः both with the old-style क्ष; बला with ब (inner stroke), 1000 dpi."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 79,
+  "printed_number": "७७",
+  "kind": "verse",
+  "deva": "गायत्र्या गीयते यस्य धियां तेजः प्रचोदकम् । चोदयेदपि कच्चिन्नः स धियः सत्पथे प्रभुः ॥ ७७ ॥",
+  "scan_page": [
+   100
+  ],
+  "printed_page": "८६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v078_p100.png. Printed '॥७७॥' without inner spaces.",
+   "The page footnote (पं० १४) concerns commentary line 14, not the verse; not transcribed."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 79.5,
+  "printed_number": null,
+  "kind": "gap",
+  "deva": "",
+  "scan_page": [
+   101,
+   102
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "GAP IN THE SCAN: scan p. 101 is printed page ८७ and scan p. 102 is printed page ९८. Printed pages 88-97 are not in source/scan.pdf (running heads of scan pp. 100-166 checked; they do not occur later out of order). Scan p. 102 opens with the end of the commentary on printed verse ८९ ('... ॥ ८९ ॥'), so the root verses printed ७८ to ८९ (twelve verses, if the print numbers them without a further slip) are not transcribed in Pass A. Under PROTOCOL rule 1 these pages may come only from the second scan, by a dated amendment; record numbers 80-91 are left free for them. Records from printed ९० on are numbered on the assumption of twelve missing verses (record n = printed number + 2); this must be checked when the missing pages are read."
+  ],
+  "footnotes": []
  }
 ]
