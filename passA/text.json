@@ -795,5 +795,81 @@
    "Four printed lines, lines 2 and 4 indented. Crop v050_p072.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 52,
+  "printed_number": "५०",
+  "kind": "verse",
+  "deva": "यावदुत्तरमास्वाद-सहस्रगुणविस्तरः । त्वद्भक्तिरसपीयूषा-न्नाथ नान्यत्र दृश्यते ॥ ५० ॥",
+  "scan_page": [
+   73
+  ],
+  "printed_page": "५९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (आस्वाद-, पीयूषा-). Crop v051_p073.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 53,
+  "printed_number": "५१",
+  "kind": "verse",
+  "deva": "उपसंहृतकामाय कामायतिमतन्वते । अवतंसितसोमाय सोमाय स्वामिने नमः ॥ ५१ ॥",
+  "scan_page": [
+   74
+  ],
+  "printed_page": "६०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v052_p074.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 54,
+  "printed_number": "५२",
+  "kind": "verse",
+  "deva": "किमशक्तः करोमीति सर्वत्रानध्यवस्यतः । सर्वानुग्राहिका शक्तिः शाङ्करी शरणं मम ॥ ५२ ॥",
+  "scan_page": [
+   75
+  ],
+  "printed_page": "६१",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v053_p075.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 55,
+  "printed_number": "५३",
+  "kind": "verse",
+  "deva": "गुणातीतस्य निर्दिष्ट-निःशेषातिशयात्मनः । लभ्यते भव कुत्रांशे परः प्रतिनिधिस्तव ॥ ५३ ॥",
+  "scan_page": [
+   76
+  ],
+  "printed_page": "६२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; the line-end mark after निर्दिष्ट is a raised dot (worn hyphen), treated as a hyphen. Crop v054_p076.png.",
+   "At 400 dpi the word can look like प्राति-; at 800 and 1200 dpi (v054_prati_800.png) the stroke after प्र is the stem of the ि of ति, so प्रतिनिधि."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 56,
+  "printed_number": "५४",
+  "kind": "verse",
+  "deva": "निर्द्वन्द्वे निरुपाधौ च त्वय्यात्मनि सति प्रभो । वयं वञ्च्यामहेऽद्यापि माययामेयया तव ॥ ५४ ॥",
+  "scan_page": [
+   77
+  ],
+  "printed_page": "६३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v055_p077.png."
+  ],
+  "footnotes": []
  }
 ]
