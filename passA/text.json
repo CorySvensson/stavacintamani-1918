@@ -1707,5 +1707,36 @@
    "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (भूया-). Crop v120_p132.png. The commentary on verse ११८ runs over scan pp. 128-131 with no root verse."
   ],
   "footnotes": []
+ },
+ {
+  "n": 122,
+  "printed_number": "१२०",
+  "kind": "verse",
+  "deva": "स्तवचिन्तामणिं भूरि-मनोरथफलप्रदम् । भक्तिलक्ष्म्यालयं शंभो-र्भट्टनारायणो व्यधात् ॥ १२० ॥",
+  "scan_page": [
+   133
+  ],
+  "printed_page": "१२९",
+  "uncertain": [],
+  "notes": [
+   "Last root verse. Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (भूरि-, शंभो-). Crop v121_p133.png. लक्ष्म्या with the old-style क्ष."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 123,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीमहामाहेश्वराचार्यवर्यश्रीभट्टनारायणविरचितः स्तवचिन्तामणिः समाप्तः ।",
+  "scan_page": [
+   134
+  ],
+  "printed_page": "१३०",
+  "uncertain": [],
+  "notes": [
+   "The work's own colophon, two centred lines in small type between two rules (the second line is 'समाप्तः ।'). Crop c_p134_colophon.png; checked at 800 dpi.",
+   "Omitted by scope: on scan p. 134 above the colophon, the commentator's three closing verses numbered १-३ (गुणादित्याज्जातो ..., श्रीरामेण ..., शंभोः प्रकाशवपुषः ...); below it, the commentary's colophon (विवृतिश्चात्र ... राजानकक्षेमराजस्य); on scan p. 135, the editor's three verses on the publication and the closing benediction line. Scan p. 136 is blank; the index of verses begins on scan p. 137."
+  ],
+  "footnotes": []
  }
 ]
