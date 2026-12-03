@@ -1106,5 +1106,82 @@
    "A speck under the श of शुक्रतः (not a vowel sign)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 72,
+  "printed_number": "७०",
+  "kind": "verse",
+  "deva": "विधिरादिस्तथान्तोऽसि विश्वस्य परमेश्वर । धर्मग्रामः प्रवृत्तो य-स्त्वत्तो न स कुतो भवेत् ॥ ७० ॥",
+  "scan_page": [
+   92
+  ],
+  "printed_page": "७८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (य-). Crop v071_p092.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 73,
+  "printed_number": "७१",
+  "kind": "verse",
+  "deva": "नमस्ते भवसंभ्रान्त-भ्रान्तिमुद्भाव्य भिन्दते । ज्ञानानन्दं च निर्द्वन्द्वं देव वृत्वा विवृण्वते ॥ ७१ ॥",
+  "scan_page": [
+   94
+  ],
+  "printed_page": "८०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (संभ्रान्त-). Crop v072_p094.png. The verse stands at the top of the page."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 74,
+  "printed_number": "७२",
+  "kind": "verse",
+  "deva": "यस्याः प्राप्येत पर्यन्त-विशेषः कैर्मनोरथैः । मायामेकनिमेषेण मुष्णंस्तां पातु नः शिवः ॥ ७२ ॥",
+  "scan_page": [
+   95
+  ],
+  "printed_page": "८१",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (पर्यन्त-). Crop v073_p095.png.",
+   "मुष्णंस्तां: the two-part ण carries the anusvāra over its bar; there is no ā (1200 dpi)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 75,
+  "printed_number": "७३",
+  "kind": "verse",
+  "deva": "वैराग्यस्य गतिं गुर्वीं ज्ञानस्य परमां श्रियम् । नैःस्पृह्यस्य परां कोटिं बिभ्रतां त्वं प्रभो प्रभुः ॥ ७३ ॥",
+  "scan_page": [
+   96
+  ],
+  "printed_page": "८२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v074_p096.png. The daṇḍa after श्रियम् and the closing ॥ are blotted.",
+   "बिभ्रतां: ब with its inner stroke (1200 dpi)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 76,
+  "printed_number": "७४",
+  "kind": "verse",
+  "deva": "ब्रह्मणोऽपि भवान्ब्रह्म कस्य नेशस्त्वमीशितुः । जगत्कल्याणकल्याणं कियत्त्वमिति वेत्ति कः ॥ ७४ ॥",
+  "scan_page": [
+   97
+  ],
+  "printed_page": "८३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v075_p097.png. Printed '॥७४॥' closing without inner space."
+  ],
+  "footnotes": []
  }
 ]
