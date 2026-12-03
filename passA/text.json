@@ -871,5 +871,83 @@
    "Four printed lines, lines 2 and 4 indented. Crop v055_p077.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 57,
+  "printed_number": "५५",
+  "kind": "verse",
+  "deva": "अणिमादिगुणावाप्तिः सदैश्वर्यं भवक्षयः । अमी भव भवद्भक्ति-कल्पपादपपल्लवाः ॥ ५५ ॥",
+  "scan_page": [
+   78
+  ],
+  "printed_page": "६४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (भवद्भक्ति-). Crop v056_p078.png.",
+   "भवक्षयः: the press's old-style क्ष (a loop with a diagonal tail, as in the running head क्षेमराज॰); checked at 1200 dpi against the running head of scan p. 79."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 58,
+  "printed_number": "५६",
+  "kind": "verse",
+  "deva": "या या दिक्तत्र न क्वासि सर्वः कालो भवन्मयः । इति लब्धोऽपि कर्हि त्वं लप्स्यसे नाथ कथ्यताम् ॥ ५६ ॥",
+  "scan_page": [
+   79
+  ],
+  "printed_page": "६५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v057_p079.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 59,
+  "printed_number": "५७",
+  "kind": "verse",
+  "deva": "नमः प्रसन्नसद्वृत्त-मानसैकनिवासिने । भूरिभूतिसिताङ्गाय महाहंसाय शंभवे ॥ ५७ ॥",
+  "scan_page": [
+   80
+  ],
+  "printed_page": "६६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (सद्वृत्त-, printed with द् and वृ written apart). Crop v058_p080.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 60,
+  "printed_number": "५८",
+  "kind": "verse",
+  "deva": "हृतोद्धततमस्तान्तिः प्लुष्टाशेषभवेन्धना । त्वद्बोधदीपिका मेऽस्तु नाथ त्वद्भक्तिदीपिका ॥ ५८ ॥",
+  "scan_page": [
+   81
+  ],
+  "printed_page": "६७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v059_p081.png.",
+   "हृ is the press's ligature with the curl inside the ह (as in उपसंहृत, verse 51). The subscript under द in उद्धत has the left nib of ध (checked at 1600 dpi), so द्ध, not द्व. त्वद्बोध: subscript ब with its inner stroke (1000 dpi)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 61,
+  "printed_number": "५९",
+  "kind": "verse",
+  "deva": "विसृष्टानेकसद्बीज-गर्भं त्रैलोक्यनाटकम् । प्रस्ताव्य हर संहर्तुं त्वत्तः कोऽन्यः कविः क्षमः ॥ ५९ ॥",
+  "scan_page": [
+   82
+  ],
+  "printed_page": "६८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (सद्बीज-). Crop v060_p082.png.",
+   "क्षमः with the old-style क्ष."
+  ],
+  "footnotes": []
  }
 ]
