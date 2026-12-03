@@ -1556,5 +1556,80 @@
    "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (य-). Crop v110_p119.png. चक्षु and ईक्ष्यसे with the old-style क्ष."
   ],
   "footnotes": []
+ },
+ {
+  "n": 112,
+  "printed_number": "११०",
+  "kind": "verse",
+  "deva": "श्रेयसा श्रेय एवैत-दुपरि त्वयि या स्थितिः । तदन्तरायहृतये त्वमीश शरणं मम ॥ ११० ॥",
+  "scan_page": [
+   120
+  ],
+  "printed_page": "११६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (एवैत-). Crop v111_p120.png. हृतये with the open-curl हृ (as in verse 59)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 113,
+  "printed_number": "१११",
+  "kind": "verse",
+  "deva": "अहो स्वादुतमः शर्व-सेवाशंसासुधारसः । कुत्र कालकलामात्रे न यो नवनवायते ॥ १११ ॥",
+  "scan_page": [
+   121
+  ],
+  "printed_page": "११७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (शर्व-). Crop v112_p121.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 114,
+  "printed_number": "११२",
+  "kind": "verse",
+  "deva": "मुहुर्मुहुरविश्रान्त-स्त्रैलोक्यं कल्पनाशतैः । कल्पयन्नपि कोऽप्येको निर्विकल्पो जयत्यजः ॥ ११२ ॥",
+  "scan_page": [
+   122
+  ],
+  "printed_page": "११८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a raised-dot hyphen (अविश्रान्त-). Crop v113_p122.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 115,
+  "printed_number": "११३",
+  "kind": "verse",
+  "deva": "मलतैलाक्तसंसार-वासनावर्तिदाहिना । ज्ञानदीपेन देव त्वां कदा नु स्यामुपस्थितः ॥ ११३ ॥",
+  "scan_page": [
+   123
+  ],
+  "printed_page": "११९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (संसार-). Crop v114_p123.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 116,
+  "printed_number": "११४",
+  "kind": "verse",
+  "deva": "निमेषमपि यद्येकं क्षीणदोषे करिष्यसि । पदं चित्ते तदा शंभो किं न संपादयिष्यसि ॥ ११४ ॥",
+  "scan_page": [
+   124
+  ],
+  "printed_page": "१२०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v115_p124.png. क्षीण with the old-style क्ष; wide space before the daṇḍa of line 2."
+  ],
+  "footnotes": []
  }
 ]
