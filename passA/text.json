@@ -1631,5 +1631,81 @@
    "Four printed lines, lines 2 and 4 indented. Crop v115_p124.png. क्षीण with the old-style क्ष; wide space before the daṇḍa of line 2."
   ],
   "footnotes": []
+ },
+ {
+  "n": 117,
+  "printed_number": "११५",
+  "kind": "verse",
+  "deva": "धन्योऽस्मि कृतकृत्योऽस्मि महानस्मीति भावना । भवेत्सालम्बना तस्य यस्त्वदालम्बनः प्रभो ॥ ११५ ॥",
+  "scan_page": [
+   125
+  ],
+  "printed_page": "१२१",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v116_p125.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 118,
+  "printed_number": "११६",
+  "kind": "verse",
+  "deva": "शुभाशुभस्य सर्वस्य स्वयं कर्ता भवानपि । भवद्भक्तिस्तु जननी शुभस्यैवेश केवलम् ॥ ११६ ॥",
+  "scan_page": [
+   126
+  ],
+  "printed_page": "१२२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v117_p126.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 119,
+  "printed_number": "११७",
+  "kind": "verse",
+  "deva": "प्रसन्ने मनसि स्वामि-न्किं त्वं निविशसे किमु । त्वत्प्रवेशात्प्रसीदेत्त-दिति दोलायते जनः ॥ ११७ ॥",
+  "scan_page": [
+   127
+  ],
+  "printed_page": "१२३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; lines 1 and 3 end with hyphens (स्वामि-, प्रसीदेत्त-). Crop v118_p127.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 120,
+  "printed_number": "११८",
+  "kind": "verse",
+  "deva": "निश्चयः पुनरेषोऽत्र त्वदधिष्ठानमेव हि । प्रसादो मनसः स्वामिन् सा सिद्धिस्तत्परं पदम् ॥ ११८ ॥ ( युगलम् )",
+  "scan_page": [
+   127
+  ],
+  "printed_page": "१२३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented, then '( युगलम् )' set flush right on its own line in the same large type; it marks verses ११७-११८ as a pair and is recorded after the verse number as printed. Crop v119_p127.png.",
+   "स्वामिन् printed with virāma at the end of line 3."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 121,
+  "printed_number": "११९",
+  "kind": "verse",
+  "deva": "वचश्चेतश्च कार्यं च शरीरं मम यत्प्रभो । त्वत्प्रसादेन तद्भूया-द्भवद्भावैकभूषणम् ॥ ११९ ॥",
+  "scan_page": [
+   132
+  ],
+  "printed_page": "१२८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (भूया-). Crop v120_p132.png. The commentary on verse ११८ runs over scan pp. 128-131 with no root verse."
+  ],
+  "footnotes": []
  }
 ]
