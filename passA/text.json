@@ -1402,5 +1402,81 @@
    "Layout: from scan p. 110 the running heads are swapped (verso क्षेमराजाचार्य॰, recto स्तवचिन्तामणिः); no effect on the verses."
   ],
   "footnotes": []
+ },
+ {
+  "n": 102,
+  "printed_number": "१००",
+  "kind": "verse",
+  "deva": "नमस्त्रैलोक्यनाथाय तुभ्यं भव भवज्जुषाम् । त्रिलोकीनाथतादान-निर्विनायकशक्तये ॥ १०० ॥",
+  "scan_page": [
+   110
+  ],
+  "printed_page": "१०६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (तादान-). Crop v101_p110.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 103,
+  "printed_number": "१०१",
+  "kind": "verse",
+  "deva": "निःशेषक्लेशहानस्य हेतुः क इति संशये । स्वामिन्सोऽसीति निश्चित्य कस्त्वां न शरणं गतः ॥ १०१ ॥",
+  "scan_page": [
+   111
+  ],
+  "printed_page": "१०७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v102_p111.png. A speck above the स of संशये (not a sign)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 104,
+  "printed_number": "१०२",
+  "kind": "verse",
+  "deva": "भुक्त्वा भोगान्भवभ्रान्तिं हित्वा लप्स्ये परं पदम् । इत्याशंसेह शोभेत शंभौ भक्तिमतः परम् ॥ १०२ ॥",
+  "scan_page": [
+   112
+  ],
+  "printed_page": "१०८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v103_p112.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 105,
+  "printed_number": "१०३",
+  "kind": "verse",
+  "deva": "नाथ स्वप्नेऽपि यत्कुर्यां ब्रूयां वा साध्वसाधु वा । त्वदधीनत्वदर्पेण सर्वत्रात्रास्मि निर्वृतः ॥ १०३ ॥",
+  "scan_page": [
+   113
+  ],
+  "printed_page": "१०९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v104_p113.png.",
+   "त्वदधीन: the mark under द is this press's normal tail of द, not a virāma (1200 dpi)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 106,
+  "printed_number": "१०४",
+  "kind": "verse",
+  "deva": "ज्योतिषामपि यज्ज्योति-स्तत्र त्वद्धाम्नि धावतः । चित्तस्येश तमःस्पर्शो मन्ये वन्ध्यात्मजानुजः ॥ १०४ ॥",
+  "scan_page": [
+   114
+  ],
+  "printed_page": "११०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (ज्योति-). Crop v105_p114.png."
+  ],
+  "footnotes": []
  }
 ]
