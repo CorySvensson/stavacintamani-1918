@@ -1027,5 +1027,84 @@
    "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (आरम्भ-). Crop v065_p087.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 67,
+  "printed_number": "६५",
+  "kind": "verse",
+  "deva": "महत्स्वप्यर्थकृच्छ्रेषु मोहौघमलिनीकृताः । स्मृते यस्मिन् प्रसीदन्ति मतयस्तं शिवं स्तुमः ॥ ६५ ॥",
+  "scan_page": [
+   88
+  ],
+  "printed_page": "७४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v066_p088.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 68,
+  "printed_number": "६६",
+  "kind": "verse",
+  "deva": "प्रभो भवत एवेह प्रभुशक्तिरभङ्गुरा । यदिच्छया प्रतायेते त्रैलोक्यस्य लयोदयौ ॥ ६६ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "७५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v067_p089.png.",
+   "प्रतायेते checked at 1000 dpi; अभङ्गुरा printed with ङ् and गु written apart."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 69,
+  "printed_number": "६७",
+  "kind": "verse",
+  "deva": "कुकर्मापि यमुद्दिश्य देवं स्यात्सुकृतं परम् । सुकृतस्यापि सौकृत्यं यतोऽन्यत्र न सोऽसि भोः ॥ ६७ ॥",
+  "scan_page": [
+   89
+  ],
+  "printed_page": "७५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v068_p089.png. Printed '॥६७॥' without inner spaces.",
+   "देवं has a clear anusvāra (1000 dpi); the ा of कर्मा is broken into two strokes (worn type)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 70,
+  "printed_number": "६८",
+  "kind": "verse",
+  "deva": "एष मुष्ट्या गृहीतोऽसि दृष्ट एष क्व यासि नः । इति भक्तिरसाध्माता धन्या धावन्ति धूर्जटिम् ॥ ६८ ॥",
+  "scan_page": [
+   90
+  ],
+  "printed_page": "७६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v069_p090.png. Printed '॥६८॥' without inner spaces.",
+   "क्व is the press's ligature (as in क्वासि, verse 57)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 71,
+  "printed_number": "६९",
+  "kind": "verse",
+  "deva": "स्तुमस्त्वामृग्यजुःसाम्नां शुक्रतः परतः परम् । यस्य वेदात्मिकाज्ञेय-महो गम्भीरसुन्दरी ॥ ६९ ॥",
+  "scan_page": [
+   91
+  ],
+  "printed_page": "७७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (आज्ञेय-). Crop v070_p091.png.",
+   "A speck under the श of शुक्रतः (not a vowel sign)."
+  ],
+  "footnotes": []
  }
 ]
