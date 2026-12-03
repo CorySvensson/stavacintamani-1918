@@ -949,5 +949,83 @@
    "क्षमः with the old-style क्ष."
   ],
   "footnotes": []
+ },
+ {
+  "n": 62,
+  "printed_number": "६०",
+  "kind": "verse",
+  "deva": "नमः सदसतां कर्तु-मसत्त्वं सत्त्वमेव वा । स्वतन्त्रायास्वतन्त्राय व्ययैश्वर्यैकशालिने ॥ ६० ॥",
+  "scan_page": [
+   84
+  ],
+  "printed_page": "७०",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (कर्तु-). Crop v061_p084.png.",
+   "Lines 3 and 4 break inside a compound without a hyphen (स्वतन्त्रायास्वतन्त्राय / व्ययैश्वर्यैकशालिने); recorded with a space at the printed line break, as printed."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 63,
+  "printed_number": "६१",
+  "kind": "verse",
+  "deva": "त्रैलोक्येऽप्यत्र यो यावा-नानन्दः कश्चिदीक्ष्यते । स बिन्दुर्यस्य तं वन्दे देवमानन्दसागरम् ॥ ६१ ॥",
+  "scan_page": [
+   85
+  ],
+  "printed_page": "७१",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a raised-dot hyphen (यावा-). Crop v062_p085.png.",
+   "दीक्ष्यते: old-style क्ष joined to य (1200 dpi check)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 64,
+  "printed_number": "६२",
+  "kind": "verse",
+  "deva": "अहो ब्रह्मादयो धन्या ये विमुक्तान्यसंकथम् । नमो नमः शिवायेति जपन्त्याह्लादविह्वलाः ॥ ६२ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "७२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented. Crop v063_p086.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 65,
+  "printed_number": "६३",
+  "kind": "verse",
+  "deva": "निष्कामायापि कामाना-मनन्तानां विधायिने । अनादित्वेऽपि विश्वस्य भोक्त्रे भव नमोऽस्तु ते ॥ ६३ ॥",
+  "scan_page": [
+   86
+  ],
+  "printed_page": "७२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (कामाना-). Crop v064_p086.png.",
+   "A small stray speck below the line between भोक्त्रे and भव (not a letter)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 66,
+  "printed_number": "६४",
+  "kind": "verse",
+  "deva": "स्तुमस्त्रिभुवनारम्भ-मूलप्रकृतिमीश्वरम् । लिप्सेरन्नोपकारं के यतः संपूर्णधर्मणः ॥ ६४ ॥",
+  "scan_page": [
+   87
+  ],
+  "printed_page": "७३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (आरम्भ-). Crop v065_p087.png."
+  ],
+  "footnotes": []
  }
 ]
