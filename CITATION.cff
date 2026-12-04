@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this transcription, please cite it as below."
+title: "Stavacintāmaṇi of Bhaṭṭa Nārāyaṇa, root verses: the 1918 Kashmir Series print (KSTS X), transcribed letter by letter from the page images"
+version: "0.9"
+date-released: "2026-12-04"
+license: CC-BY-4.0
+authors:
+  - family-names: Svensson
+    given-names: Cory
+    email: C.J.Svensson@proton.me
+    orcid: "https://orcid.org/0009-0007-1628-6065"
+type: dataset
+keywords: [Sanskrit, Stavacintāmaṇi, Bhaṭṭa Nārāyaṇa, Kṣemarāja, Kashmir Śaivism, hymn, transcription, Kashmir Series of Texts and Studies]
