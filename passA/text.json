@@ -1249,6 +1249,93 @@
   "footnotes": []
  },
  {
+  "n": 80,
+  "printed_number": "७८",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "अष्टमूर्ते किमेकस्यामपि मूर्तौ न नः स्थितिम् । शाश्वतीं कुरुषे यद्वा तुष्टः सर्वं करिष्यसि ॥ ७८ ॥",
+  "scan_page": [
+   101
+  ],
+  "printed_page": "८८",
+  "uncertain": [],
+  "notes": [
+   "From the second scan: scan_page refers to source/scan_dli.pdf (see PROTOCOL amendment 2026-12-03 and METHOD). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (किमेकस्या-). Crop dli_v080_p101.png.",
+   "यद्वा: द over व (800 dpi); सर्वं with repha and anusvāra (800 dpi)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 81,
+  "printed_number": "७९",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "वस्तुतत्त्वं पदार्थानां प्रायेणार्थक्रियाकरम् । भवतस्त्वीश नामापि मोक्षपर्यन्तसिद्धिदम् ॥ ७९ ॥",
+  "scan_page": [
+   101
+  ],
+  "printed_page": "८८",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented. Crop dli_v081_p101.png. A stray dot under त of भवत is not a sign.",
+   "मोक्ष: the म is broken at its top left (looks like ग at 400 dpi), followed by the old-style क्ष (1200 dpi). सिद्धि: the stroke after त is the stem of the ि on स; the subscript under द has the left nib of ध (1600 dpi)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 82,
+  "printed_number": "८०",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "मुहुर्मुहुर्जगच्चित्रस्यान्यान्यां स्थितिमूहितुम् । शक्तिर्या ते तया नाथ को मनस्वी न विस्मितः ॥ ८० ॥",
+  "scan_page": [
+   102
+  ],
+  "printed_page": "८९",
+  "uncertain": [
+   "मुहुर्मुहुर्जगच्चित्र: the top of printed line 1 did not print (or was lost in the scan): no headline, the two rephas and the hook of ि are not visible. Visible: मुहु मुहु जग | च्च त्र-, where | is a bare stem before च्च (read as the stem of ि). Reading supplied from the visible forms; to be checked against another copy.",
+   "स्थितिमूहितुम्: the hooks of ि (ति) and ि (हि) are lost, leaving stems with small stubs; the ू under म is clear at 1200 dpi (an earlier 1200 dpi crop cut it off and suggested मी). The commentary on the next page glosses ऊहितुं. Reading of the hooks supplied from the stems."
+  ],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (चित्र-). Crop dli_v082_p102.png; line 1 checked at 1200 dpi (the scan is bitonal, so contrast cannot recover the missing top)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 83,
+  "printed_number": "८१",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "दुष्करं सुकरीकर्तुं दुःखं सुखयितुं तथा । एकवीरा स्मृतिर्यस्य तं स्मरामः स्मरद्विषम् ॥ ८१ ॥",
+  "scan_page": [
+   103
+  ],
+  "printed_page": "९०",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented. Crop dli_v083_p103.png.",
+   "सुखयितुं and स्मरद्विषम्: the stroke after ख and after र is the stem of the ि on the next akṣara, not ā. स्म is the press's ligature (looks like स्स)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 84,
+  "printed_number": "८२",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "जयन्ति गीतयो यासां स गेयः परमेश्वरः । यन्नाम्नापि महात्मानः कीर्यन्ते पुलकाङ्कुरैः ॥ ८२ ॥",
+  "scan_page": [
+   104
+  ],
+  "printed_page": "९१",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented. Crop dli_v084_p104.png.",
+   "पुलकाङ्कुरैः: printed with ङ and virāma before कु (not a ligature)."
+  ],
+  "footnotes": []
+ },
+ {
   "n": 92,
   "printed_number": "९०",
   "kind": "verse",
