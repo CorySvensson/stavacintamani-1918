@@ -1032,5 +1032,58 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 80,
+  "printed_number": 78,
+  "kind": "verse",
+  "deva": "अष्टमूर्ते किमेकस्या-\nमपि मूर्तौ न नः स्थितिम् ।\nशाश्वतीं कुरुषे यद्वा\nतुष्टः सर्वं करिष्यसि ॥ ७८ ॥",
+  "scan_page": [
+   101
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": [
+   "Printed p. ८८, read from the DLI scan (main scan lacks printed pp. 88-97)."
+  ]
+ },
+ {
+  "n": 81,
+  "printed_number": 79,
+  "kind": "verse",
+  "deva": "वस्तुतत्त्वं पदार्थानां\nप्रायेणार्थक्रियाकरम् ।\nभवतस्त्वीश नामापि\nमोक्षपर्यन्तसिद्धिदम् ॥ ७९ ॥",
+  "scan_page": [
+   101
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 82,
+  "printed_number": 80,
+  "kind": "verse",
+  "deva": "मुहुर्मुहुर्जगच्चित्र-\nस्यान्यान्यां स्थितिमूहितुम् ।\nशक्तिर्या ते तया नाथ\nको मनस्वी न विस्मितः ॥ ८० ॥",
+  "scan_page": [
+   102
+  ],
+  "scan": "dli",
+  "uncertain": [
+   "मुहुर्मुहुर्जगच्चित्र: the upper strokes of this line (headline, both rephas, the i-sign loop of चि) are lost in the DLI scan; only the letter bodies show (crop v081z)",
+   "स्थितिमूहितुम्: the i-sign loops over थि and हि are faint and broken in the DLI scan (crop v081z)"
+  ],
+  "notes": []
+ },
+ {
+  "n": 83,
+  "printed_number": 81,
+  "kind": "verse",
+  "deva": "दुष्करं सुकरीकर्तुं\nदुःखं सुखयितुं तथा ।\nएकवीरा स्मृतिर्यस्य\nतं स्मरामः स्मरद्विषम् ॥ ८१ ॥",
+  "scan_page": [
+   103
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": []
  }
 ]
