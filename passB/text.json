@@ -1139,5 +1139,61 @@
   "notes": [
    "After किमीशैष a wide gap and a faint short vertical mark stand where no punctuation belongs (stray spacing material); not transcribed."
   ]
+ },
+ {
+  "n": 88,
+  "printed_number": 86,
+  "kind": "verse",
+  "deva": "तदभङ्गि तदग्राम्यं\nतदेकमुपपत्तिमत् ।\nत्वयि कर्मफलन्यास-\nकृतामैश्वर्यमीश यत् ॥ ८६ ॥",
+  "scan_page": [
+   108
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": [
+   "तदभङ्गि: the stem after भ is the i-sign placed before the ङ्ग conjunct."
+  ]
+ },
+ {
+  "n": 89,
+  "printed_number": 87,
+  "kind": "verse",
+  "deva": "क्षमः कां नापदं हन्तुं\nकां दातुं संपदं न वा ।\nयोऽसौ स दयितोऽस्माकं\nदेवदेवो वृषध्वजः ॥ ८७ ॥",
+  "scan_page": [
+   109
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": [
+   "हन्तुं: anusvāra present (crop v088z)."
+  ]
+ },
+ {
+  "n": 90,
+  "printed_number": 88,
+  "kind": "verse",
+  "deva": "मायामयमलान्धस्य\nदिव्यस्य ज्ञानचक्षुषः ।\nनिर्मलीकरणे नाथ\nत्वद्भक्तिः परमाञ्जनम् ॥ ८८ ॥",
+  "scan_page": [
+   109
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": [
+   "निर्मलीकरणे: a speck between ली and क in the DLI scan; not a letter."
+  ]
+ },
+ {
+  "n": 91,
+  "printed_number": 89,
+  "kind": "verse",
+  "deva": "निर्भयं यद्यदानन्द-\nमयमेकं यदव्ययम् ।\nपदं देह्येहि मे देव\nतूर्णं तत्किं प्रतीक्षसे ॥ ८९ ॥",
+  "scan_page": [
+   110
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": [
+   "Last root verse read from the DLI scan (printed p. ९७)."
+  ]
  }
 ]
