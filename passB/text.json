@@ -449,5 +449,79 @@
    "ब्रह्मादयो: full द (with its tail) followed by यो, no virāma (crop v033z).",
    "No space between तम् and the double daṇḍa."
   ]
+ },
+ {
+  "n": 35,
+  "printed_number": 34,
+  "kind": "verse",
+  "deva": "अयं ब्रह्मा महेन्द्रोऽयं\nसूर्याचन्द्रमसाविमौ ।\nइति शक्तिलता यस्य\nपुष्पिता पात्वसौ भवः ॥३४॥",
+  "scan_page": [
+   55
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 36,
+  "printed_number": 35,
+  "kind": "verse",
+  "deva": "भ्रमो न लभ्यते यस्य\nभ्रान्तान्तःकरणैरपि ।\nदूरगैरपि यस्यान्तो\nदुर्गमस्तं स्तुमो मृडम् ॥३५॥",
+  "scan_page": [
+   57
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 37,
+  "printed_number": 36,
+  "kind": "verse",
+  "deva": "नमः स्तुतौ स्मृतौ ध्याने\nदर्शने स्पर्शने तथा ।\nप्राप्तौ चानन्दवृन्दाय\nदयिताय कपर्दिने ॥ ३६ ॥",
+  "scan_page": [
+   58
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 38,
+  "printed_number": 37,
+  "kind": "verse",
+  "deva": "किं स्मयेनेति मत्वापि\nमनसा परमेश्वर ।\nस्मयेन त्वन्मयोऽस्मीति\nमामि नात्मनि किं मुदा ॥ ३७ ॥",
+  "scan_page": [
+   59
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "मनसा: the न is partly broken in the type."
+  ]
+ },
+ {
+  "n": 39,
+  "printed_number": 38,
+  "kind": "verse",
+  "deva": "चिन्तयित्वापि कर्तव्य-\nकोटीश्चित्तस्य चापलात् ।\nविश्राम्यन्भव भावत्क-\nचित्तानन्दे रमे भृशम् ॥ ३८ ॥",
+  "scan_page": [
+   60
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 40,
+  "printed_number": 39,
+  "kind": "verse",
+  "deva": "सूक्ष्मोऽसि चेत्त्रिलोकीयं\nकलामात्रं कथं तव ।\nस्थूलोऽथ किं सुदर्शो न\nब्रह्मादिभिरपि प्रभो ॥ ३९ ॥",
+  "scan_page": [
+   62
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
