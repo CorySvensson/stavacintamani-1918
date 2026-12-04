@@ -523,5 +523,57 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 41,
+  "printed_number": 40,
+  "kind": "verse",
+  "deva": "वाच्य एषां त्वमेवेति\nनाभविष्यदिदं यदि ।\nकः क्लेशं देव वाग्जाले-\nष्वकरिष्यत्सुधीस्तदा ॥ ४० ॥",
+  "scan_page": [
+   63
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "A stray vertical mark (spacing material) stands between इदं and यदि; not a letter."
+  ]
+ },
+ {
+  "n": 42,
+  "printed_number": 41,
+  "kind": "verse",
+  "deva": "क्रमेण कर्मणा केन\nकया वा प्रज्ञया प्रभो ।\nदृश्योऽसीत्युपदेशेन\nप्रसादः क्रियतां मम ॥ ४१ ॥",
+  "scan_page": [
+   64
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 43,
+  "printed_number": 42,
+  "kind": "verse",
+  "deva": "नमो निरुपकार्याय\nत्रैलोक्यैकोपकारिणे ।\nसर्वस्य स्पृहणीयाय\nनिःस्पृहाय कपर्दिने ॥ ४२ ॥",
+  "scan_page": [
+   65
+  ],
+  "scan": "main",
+  "uncertain": [
+   "निरुपकार्याय: the type of रुप is heavy and blurred; a small speck after the final य is not read as an anusvāra (crop v042z)"
+  ],
+  "notes": []
+ },
+ {
+  "n": 44,
+  "printed_number": 43,
+  "kind": "verse",
+  "deva": "अहो क्षेत्रज्ञता सेयं\nकार्याय महते सताम् ।\nययानन्तफलां भक्तिं\nवपन्ति त्वय्यमी प्रभो ॥ ४३ ॥",
+  "scan_page": [
+   66
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
