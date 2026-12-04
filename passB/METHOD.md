@@ -12,7 +12,7 @@ Start: 2026-12-04T05:14Z.
 ## Workflow
 
 1. Contact sheets of the whole scan to find the start and end of the work.
-2. Per page: 100 dpi overview, then `lines_b.py` for exact line positions, then a 400 dpi crop of each root verse (kept in `passB/crops/`, named `vNNN` by record number, `hNNN` for the heading, `cNNN` for the colophon).
+2. Per page: 100 dpi overview, then `lines_b.py` for exact line positions, then a 400 dpi crop of each root verse (kept in `passB/crops/`, named `vNNN` by the running count of verses (record n minus 1), `hNNN` for the heading, `cNNN` for the colophon).
 3. Doubtful akṣaras: re-crop the word at 800-1600 dpi (crop name with suffix `z`).
 4. Records appended to `passB/text.json` with `tools/add_record.py`; commit every 5 verses.
 

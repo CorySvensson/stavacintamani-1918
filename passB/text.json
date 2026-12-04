@@ -82,5 +82,137 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 7,
+  "printed_number": 6,
+  "kind": "verse",
+  "deva": "भिन्नेष्वपि न भिन्नं य-\nच्छिन्नेष्वच्छिन्नमेव च ।\nनमामः सर्वसामान्यं\nरूपं तत्पारमेश्वरम् ॥ ६ ॥",
+  "scan_page": [
+   28
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Wide space before the daṇḍa of the first half as printed."
+  ]
+ },
+ {
+  "n": 8,
+  "printed_number": 7,
+  "kind": "verse",
+  "deva": "प्रणवोर्ध्वार्धमात्रातोऽ-\nप्यणवे महते पुनः ।\nब्रह्माण्डादपि नैर्गुण्य-\nगुणाय स्थाणवे नमः ॥ ७ ॥",
+  "scan_page": [
+   29
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends with avagraha followed by the printed hyphen."
+  ]
+ },
+ {
+  "n": 9,
+  "printed_number": 8,
+  "kind": "verse",
+  "deva": "ब्रह्माण्डगर्भिणीं व्योम-\nव्यापिनः सर्वतोगतेः ।\nपरमेश्वरहंसस्य\nशक्तिं हंसीमिव स्तुमः ॥ ८ ॥",
+  "scan_page": [
+   30
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "शक्तिं: anusvāra placed inside the i-loop (crop v008z)."
+  ]
+ },
+ {
+  "n": 10,
+  "printed_number": 9,
+  "kind": "verse",
+  "deva": "निरुपादानसंभार-\nमभित्तावेव तन्वते ।\nजगच्चित्रं नमस्तस्मै\nकलाश्लाघ्याय शूलिने ॥ ९ ॥",
+  "scan_page": [
+   31
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "जगच्चित्रं: i-sign bar before a stacked च्च (crop v009z)."
+  ]
+ },
+ {
+  "n": 11,
+  "printed_number": 10,
+  "kind": "verse",
+  "deva": "मायाजलोदरात्सम्य-\nगुद्धृत्य विमलीकृतम् ।\nशिवज्ञानं स्वतो दुग्धं\nदेह्येहि हरहंस नः ॥ १० ॥",
+  "scan_page": [
+   33
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 12,
+  "printed_number": 11,
+  "kind": "verse",
+  "deva": "षट्प्रमाणीपरिच्छेद-\nभेदयोगेऽप्यभेदिने ।\nपरमार्थैकभावाय\nबलिं यामो भवाय ते ॥ ११ ॥",
+  "scan_page": [
+   34
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 13,
+  "printed_number": 12,
+  "kind": "verse",
+  "deva": "अपि पश्येम गम्भीरां\nपरेण ज्योतिषाभितः ।\nउन्मृष्टतमसं रम्या-\nमन्तर्भव भवद्गुहाम् ॥ १२ ॥",
+  "scan_page": [
+   36
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 14,
+  "printed_number": 13,
+  "kind": "verse",
+  "deva": "नमस्तेभ्योऽपि ये सोम-\nकलाकलितशेखरम् ।\nनाथं स्वप्नेऽपि पश्यन्ति\nपरमानन्ददायिनम् ॥ १३ ॥",
+  "scan_page": [
+   37
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 15,
+  "printed_number": 14,
+  "kind": "verse",
+  "deva": "भगवन्भव भावत्कं\nभावं भावयितुं रुचिः ।\nपुनर्भवभयोच्छेद-\nदक्षा कस्मै न रोचते ॥१४॥",
+  "scan_page": [
+   37
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Verse number printed without spaces inside the double daṇḍas."
+  ]
+ },
+ {
+  "n": 16,
+  "printed_number": 15,
+  "kind": "verse",
+  "deva": "यावज्जीवं जगन्नाथ\nकर्तव्यमिदमस्तु नः ।\nत्वत्प्रसादात्त्वदेकाग्र-\nमनस्कत्वेन या स्थितिः ॥१५॥",
+  "scan_page": [
+   38
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Verse number printed without spaces inside the double daṇḍas."
+  ]
  }
 ]
