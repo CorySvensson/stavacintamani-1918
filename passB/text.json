@@ -1476,5 +1476,55 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 114,
+  "printed_number": 112,
+  "kind": "verse",
+  "deva": "मुहुर्मुहुरविश्रान्त-\nस्त्रैलोक्यं कल्पनाशतैः ।\nकल्पयन्नपि कोऽप्येको\nनिर्विकल्पो जयत्यजः ॥ ११२ ॥",
+  "scan_page": [
+   122
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 115,
+  "printed_number": 113,
+  "kind": "verse",
+  "deva": "मलतैलाक्तसंसार-\nवासनावर्तिदाहिना ।\nज्ञानदीपेन देव त्वां\nकदा नु स्यामुपस्थितः ॥ ११३ ॥",
+  "scan_page": [
+   123
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "उपस्थितः: the stem after प is the i-sign of स्थि."
+  ]
+ },
+ {
+  "n": 116,
+  "printed_number": 114,
+  "kind": "verse",
+  "deva": "निमेषमपि यद्येकं\nक्षीणदोषे करिष्यसि ।\nपदं चित्ते तदा शंभो\nकिं न संपादयिष्यसि ॥ ११४ ॥",
+  "scan_page": [
+   124
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 117,
+  "printed_number": 115,
+  "kind": "verse",
+  "deva": "धन्योऽस्मि कृतकृत्योऽस्मि\nमहानस्मीति भावना ।\nभवेत्सालम्बना तस्य\nयस्त्वदालम्बनः प्रभो ॥ ११५ ॥",
+  "scan_page": [
+   125
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
