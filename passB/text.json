@@ -749,5 +749,62 @@
   "notes": [
    "भवत्तयः: the त्त form (त with the lower loop, as in यावदुत्तर), not त्व (crop v056z)."
   ]
+ },
+ {
+  "n": 58,
+  "printed_number": 56,
+  "kind": "verse",
+  "deva": "या या दिक्तत्र न क्वासि\nसर्वः कालो भवन्मयः ।\nइति लब्धोऽपि कर्हि त्वं\nलप्स्यसे नाथ कथ्यताम् ॥ ५६ ॥",
+  "scan_page": [
+   79
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "कर्हि: repha joined to the i-sign, as in कर्हिचित् (verse 17)."
+  ]
+ },
+ {
+  "n": 59,
+  "printed_number": 57,
+  "kind": "verse",
+  "deva": "नमः प्रसन्नसद्वृत्त-\nमानसैकनिवासिने ।\nभूरिभूतिसिताङ्गाय\nमहाहंसाय शंभवे ॥ ५७ ॥",
+  "scan_page": [
+   80
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "सद्वृत्त: printed with a visible virāma under द before वृ; written as the ordinary conjunct."
+  ]
+ },
+ {
+  "n": 60,
+  "printed_number": 58,
+  "kind": "verse",
+  "deva": "हृतोद्धततमस्तान्तिः\nप्लुष्टाशेषभवेन्धना ।\nत्वद्बोधदीपिका मेऽस्तु\nनाथ त्वद्भक्तिदीपिका ॥ ५८ ॥",
+  "scan_page": [
+   81
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "त्वद्बोध: stacked द over ब; the lower member shows the inner stroke of ब (crop v059z)."
+  ]
+ },
+ {
+  "n": 61,
+  "printed_number": 59,
+  "kind": "verse",
+  "deva": "विसृष्टानेकसद्बीज-\nगर्भं त्रैलोक्यनाटकम् ।\nप्रस्ताव्य हर संहर्तुं\nत्वत्तः कोऽन्यः कविः क्षमः ॥ ५९ ॥",
+  "scan_page": [
+   82
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "सद्बीज: stacked द over ब with the inner stroke (crop v060z).",
+   "संहर्तुं: anusvāra beside the repha (crop v060y)."
+  ]
  }
 ]
