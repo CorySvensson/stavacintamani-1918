@@ -1336,6 +1336,91 @@
   "footnotes": []
  },
  {
+  "n": 85,
+  "printed_number": "८३",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "भवानिव भवानेव भवेद्यदि परं भव । स्वशक्तिव्यूहसंव्यूढत्रैलोक्यारम्भसंहृतिः ॥ ८३ ॥",
+  "scan_page": [
+   105
+  ],
+  "printed_page": "९२",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (संव्यूढ-). Crop dli_v085_p105.png.",
+   "भवेद्यदि: the stroke after द्य is the stem of the ि of दि. संहृतिः: ह with the open curl inside (हृ), 1600 dpi."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 86,
+  "printed_number": "८४",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "मन्त्रोऽसि मन्त्रणीयोऽसि मन्त्री त्वत्तः कुतोऽपरः । स मह्यं देहि तं मन्त्रं त्वन्मन्त्रः स्यां यथा प्रभो ॥ ८४ ॥",
+  "scan_page": [
+   105
+  ],
+  "printed_page": "९२",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented. Crop dli_v086_p105.png.",
+   "An irregular vertical blot before देहि (a raised space or dirt, 1200 dpi) is not a letter."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 87,
+  "printed_number": "८५",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "भारूपः सत्यसंकल्पस्त्वमात्मा यस्य सोऽप्यहम् । संसारीति किमीशैष स्वप्नः सोऽपि कुतस्त्वयि ॥ ८५ ॥",
+  "scan_page": [
+   106
+  ],
+  "printed_page": "९३",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (संकल्प-). Crop dli_v087_p106.png.",
+   "A thin short vertical mark after किमीशैष (line 3), lower and lighter than a daṇḍa, is taken as a raised space, not a daṇḍa (1200 dpi). कुतस्त्वयि: the stroke after त्व is the stem of the ि of यि."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 88,
+  "printed_number": "८६",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "तदभङ्गि तदग्राम्यं तदेकमुपपत्तिमत् । त्वयि कर्मफलन्यासकृतामैश्वर्यमीश यत् ॥ ८६ ॥",
+  "scan_page": [
+   108
+  ],
+  "printed_page": "९५",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (न्यास-). Crop dli_v088_p108.png. No root verse on printed p. ९४ (scan_dli p. 107, commentary only).",
+   "तदभङ्गि, तदग्राम्यं: the tail of द is not a virāma; ङ्गि with ङ over ग (1200 dpi). उपपत्तिमत्: the stroke after प is the stem of the ि of त्ति."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 89,
+  "printed_number": "८७",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "क्षमः कां नापदं हन्तुं कां दातुं संपदं न वा । योऽसौ स दयितोऽस्माकं देवदेवो वृषध्वजः ॥ ८७ ॥",
+  "scan_page": [
+   109
+  ],
+  "printed_page": "९६",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; the verse opens the page (the lead-in is at the foot of scan_dli p. 108). Crop dli_v089_p109.png.",
+   "क्षमः: the press's old-style क्ष (1200 dpi). The tail of द (नापदं, संपदं, दयितो, देवदेवो) is not a virāma. The quoted verse below (smaller type, in quotation marks) belongs to the commentary; not transcribed."
+  ],
+  "footnotes": []
+ },
+ {
   "n": 92,
   "printed_number": "९०",
   "kind": "verse",
