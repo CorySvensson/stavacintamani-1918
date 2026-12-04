@@ -1195,5 +1195,72 @@
   "notes": [
    "Last root verse read from the DLI scan (printed p. ९७)."
   ]
+ },
+ {
+  "n": 92,
+  "printed_number": 90,
+  "kind": "verse",
+  "deva": "अहो निसर्गगम्भीरो\nघोरः संसारसागरः ।\nअहो तत्तरणोपायः\nपरः कोऽपि महेश्वरः ॥ ९० ॥",
+  "scan_page": [
+   102
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Main scan resumes at printed p. ९८."
+  ]
+ },
+ {
+  "n": 93,
+  "printed_number": 91,
+  "kind": "verse",
+  "deva": "नमः कृतकृतान्तान्त\nतुभ्यं मदनमर्दिने ।\nमस्तकन्यस्तगंगाय\nयथायुक्तार्थकारिणे ॥ ९१ ॥",
+  "scan_page": [
+   103
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "No hyphen at the end of the first line as printed.",
+   "गंगाय written with anusvāra as printed."
+  ]
+ },
+ {
+  "n": 94,
+  "printed_number": 92,
+  "kind": "verse",
+  "deva": "ऐश्वर्यज्ञानवैराग्य-\nधर्मेभ्योऽप्युपरि स्थितिम् ।\nनाथ प्रार्थयमानानां\nत्वदृते का परा गतिः ॥ ९२ ॥",
+  "scan_page": [
+   103
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "धर्मेभ्यो: repha and a single e-stroke (crop v093z)."
+  ]
+ },
+ {
+  "n": 95,
+  "printed_number": 93,
+  "kind": "verse",
+  "deva": "त्वय्यनिच्छति कः शंभो\nशक्तः कुब्जयितुं तृणम् ।\nत्वदिच्छानुगृहीतस्तु\nवहेद्ब्राह्मीं धुरं न कः ॥ ९३ ॥",
+  "scan_page": [
+   104
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 96,
+  "printed_number": 94,
+  "kind": "verse",
+  "deva": "हरप्रणतिमाणिक्य-\nमुकुटोत्कटमस्तकाः ।\nनमेयुः कं परं कं वा\nनमयेयुर्न धीधनाः ॥ ९४ ॥",
+  "scan_page": [
+   105
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
