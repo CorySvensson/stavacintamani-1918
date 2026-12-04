@@ -1,0 +1,29 @@
+# Pass B method
+
+Start: 2026-12-04T05:14Z.
+
+## Inputs and tools
+
+- Scans only: `source/scan.pdf` (main); `source/scan_dli.pdf` (dli) only for printed pp. 88-97 per the 2026-12-03 amendment.
+- Rendering: `pdftoppm` (grayscale PNG). No OCR engine at any point; every letter read by eye from images.
+- Helpers written for this pass: `tools/crop300_b.sh` (100 dpi page overview, and crops given in 100 dpi overview coordinates rendered at 400 dpi or higher, for either scan) and `tools/lines_b.py` (lists ink line bands on a 100 dpi render with y extent, to place crops; it only locates text).
+- Low-dpi contact sheets (30 dpi, git-ignored in `passB/scratch/`) to locate the work and the large-type root verses.
+
+## Workflow
+
+1. Contact sheets of the whole scan to find the start and end of the work.
+2. Per page: 100 dpi overview, then `lines_b.py` for exact line positions, then a 400 dpi crop of each root verse (kept in `passB/crops/`, named `vNNN` by record number, `hNNN` for the heading, `cNNN` for the colophon).
+3. Doubtful akṣaras: re-crop the word at 800-1600 dpi (crop name with suffix `z`).
+4. Records appended to `passB/text.json` with `tools/add_record.py`; commit every 5 verses.
+
+## Conventions
+
+- `deva` keeps the printed line breaks as newline characters, and a printed line-end hyphen is kept as printed.
+- Daṇḍas and the verse number exactly as printed (`॥ १ ॥` with spaces as printed).
+- The old-style ligature forms of the print (for example the ण that looks like "रा" joined) are written with the standard Unicode letter.
+- Anusvāra versus class nasal is written as printed.
+
+## Decision log
+
+- 2026-12-04. Root verses identified by type size: the work's verses are in the largest body type, introduced by Kṣemarāja's prose ("... āha" etc.) and followed by commentary in smaller type. Kṣemarāja's own four opening verses on scan pp. 15-16 (numbered १-४ in a medium type, beginning on p. 15 after the title) are commentary matter and are NOT transcribed.
+- 2026-12-04. Heading record: the title block of scan p. 15, "अथ / स्तवचिन्तामणिः । / श्रीभट्टनारायणविरचितः ।". Excluded from it: the invocation line above the ornament ("ओं नमः ..."), which stands over the whole book including the commentary, and the line "श्रीक्षेमराजकृतविवृत्युपेतः ।", which names the commentary.

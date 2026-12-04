@@ -1,0 +1,86 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ\nस्तवचिन्तामणिः ।\nश्रीभट्टनारायणविरचितः ।",
+  "scan_page": [
+   15
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Title block of the work; the invocation line above the ornament and the line naming Kṣemarāja's commentary are not included."
+  ]
+ },
+ {
+  "n": 2,
+  "printed_number": 1,
+  "kind": "verse",
+  "deva": "सुगिरा चित्तहारिण्या\nपश्यन्त्या दृश्यमानया ।\nजयत्युल्लासितानन्द-\nमहिमा परमेश्वरः ॥ १ ॥",
+  "scan_page": [
+   16
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Preceded on the same page by Kṣemarāja's opening verses numbered १-४ (not transcribed)."
+  ]
+ },
+ {
+  "n": 3,
+  "printed_number": 2,
+  "kind": "verse",
+  "deva": "यः स्फीतः श्रीदयाबोध-\nपरमानन्दसंपदा ।\nविद्योद्द्योतितमाहात्म्यः\nस जयत्यपराजितः ॥ २ ॥",
+  "scan_page": [
+   20
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "विद्योद्द्योतित: stacked दद ligature with य, read at 1000 dpi (crop v002z)."
+  ]
+ },
+ {
+  "n": 4,
+  "printed_number": 3,
+  "kind": "verse",
+  "deva": "प्रसरद्बिन्दुनादाय\nशुद्धामृतमयात्मने ।\nनमोऽनन्तप्रकाशाय\nशंकरक्षीरसिन्धवे ॥ ३ ॥",
+  "scan_page": [
+   21
+  ],
+  "scan": "main",
+  "uncertain": [
+   "प्रसरद्बिन्दु: the lower member of the stacked द-ligature looks like ब (inner stroke) but ब and व are hard to separate in this conjunct at 1000 dpi (crop v003z)"
+  ],
+  "notes": [
+   "क्ष printed in the older ligature form."
+  ]
+ },
+ {
+  "n": 5,
+  "printed_number": 4,
+  "kind": "verse",
+  "deva": "द्विषमस्त्वां त्वां स्तुमस्तुभ्यं\nमन्त्रयामोऽम्बिकापते ।\nअतिवाल्लभ्यतः साधु\nविश्वङ्नो धृतवानसि ॥ ४ ॥",
+  "scan_page": [
+   24
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "विश्वङ्नो printed with the stacked ङ्न ligature."
+  ]
+ },
+ {
+  "n": 6,
+  "printed_number": 5,
+  "kind": "verse",
+  "deva": "संहृतस्पर्शयोगाय\nसंपूर्णामृतसूतये ।\nवियन्मायास्वरूपाय\nविभवे शंभवे नमः ॥ ५ ॥",
+  "scan_page": [
+   27
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ }
+]
