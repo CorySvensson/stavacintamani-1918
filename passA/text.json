@@ -1233,22 +1233,6 @@
   "footnotes": []
  },
  {
-  "n": 79.5,
-  "printed_number": null,
-  "kind": "gap",
-  "deva": "",
-  "scan_page": [
-   101,
-   102
-  ],
-  "printed_page": null,
-  "uncertain": [],
-  "notes": [
-   "GAP IN THE SCAN: scan p. 101 is printed page ८७ and scan p. 102 is printed page ९८. Printed pages 88-97 are not in source/scan.pdf (running heads of scan pp. 100-166 checked; they do not occur later out of order). Scan p. 102 opens with the end of the commentary on printed verse ८९ ('... ॥ ८९ ॥'), so the root verses printed ७८ to ८९ (twelve verses, if the print numbers them without a further slip) are not transcribed in Pass A. Under PROTOCOL rule 1 these pages may come only from the second scan, by a dated amendment; record numbers 80-91 are left free for them. Records from printed ९० on are numbered on the assumption of twelve missing verses (record n = printed number + 2); this must be checked when the missing pages are read."
-  ],
-  "footnotes": []
- },
- {
   "n": 80,
   "printed_number": "७८",
   "kind": "verse",
@@ -1297,7 +1281,8 @@
    "स्थितिमूहितुम्: the hooks of ि (ति) and ि (हि) are lost, leaving stems with small stubs; the ू under म is clear at 1200 dpi (an earlier 1200 dpi crop cut it off and suggested मी). The commentary on the next page glosses ऊहितुं. Reading of the hooks supplied from the stems."
   ],
   "notes": [
-   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (चित्र-). Crop dli_v082_p102.png; line 1 checked at 1200 dpi (the scan is bitonal, so contrast cannot recover the missing top)."
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (चित्र-). Crop dli_v082_p102.png; line 1 checked at 1200 dpi (the scan is bitonal, so contrast cannot recover the missing top).",
+   "The printed index of root verses (scan p. 12 of source/scan.pdf, used for order only) lists this verse as the 80th, on printed p. ८९, between वस्तुतत्त्वं and दुष्करं."
   ],
   "footnotes": []
  },
@@ -1421,6 +1406,40 @@
   "footnotes": []
  },
  {
+  "n": 90,
+  "printed_number": "८८",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "मायामयमलान्धस्य दिव्यस्य ज्ञानचक्षुषः । निर्मलीकरणे नाथ त्वद्भक्तिः परमाञ्जनम् ॥ ८८ ॥",
+  "scan_page": [
+   109
+  ],
+  "printed_page": "९६",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented. Crop dli_v090_p109.png.",
+   "निर्मलीकरणे: a short low vertical between ली and क is a raised space, not a letter or daṇḍa (1200 dpi). ज्ञानचक्षुषः with the old-style क्ष."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 91,
+  "printed_number": "८९",
+  "kind": "verse",
+  "scan": "dli",
+  "deva": "निर्भयं यद्यदानन्दमयमेकं यदव्ययम् । पदं देह्येहि मे देव तूर्णं तत्किं प्रतीक्षसे ॥ ८९ ॥",
+  "scan_page": [
+   110
+  ],
+  "printed_page": "९७",
+  "uncertain": [],
+  "notes": [
+   "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (आनन्द-). Crop dli_v091_p110.png. Last verse of the scan gap: its commentary runs on to printed p. ९८ (scan p. 102 of source/scan.pdf), where record 92 follows.",
+   "देह्येहि: ह्य with the e-stroke, then ि on ह (1200 dpi). तत्किं: the stroke after त is the stem of the ि of त्कि. प्रतीक्षसे with the old-style क्ष."
+  ],
+  "footnotes": []
+ },
+ {
   "n": 92,
   "printed_number": "९०",
   "kind": "verse",
@@ -1431,7 +1450,7 @@
   "printed_page": "९८",
   "uncertain": [],
   "notes": [
-   "First verse after the scan gap (see record 79.5); record number assumes twelve verses (printed ७८-८९) in the missing pages. Four printed lines, lines 2 and 4 indented. Crop v091_p102.png."
+   "First verse after the scan gap of source/scan.pdf (printed pp. 88-97, supplied from source/scan_dli.pdf as records 80-91). The gap holds exactly twelve root verses, printed ७८-८९, so record n = printed number + 2 is verified. Four printed lines, lines 2 and 4 indented. Crop v091_p102.png."
   ],
   "footnotes": []
  },
