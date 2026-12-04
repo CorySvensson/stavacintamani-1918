@@ -958,5 +958,43 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 74,
+  "printed_number": 72,
+  "kind": "verse",
+  "deva": "यस्याः प्राप्येत पर्यन्त-\nविशेषः कैर्मनोरथैः ।\nमायामेकनिमेषेण\nमुष्णांस्तां पातु नः शिवः ॥ ७२ ॥",
+  "scan_page": [
+   95
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 75,
+  "printed_number": 73,
+  "kind": "verse",
+  "deva": "वैराग्यस्य गतिं गुर्वीं\nज्ञानस्य परमां श्रियम् ।\nनैःस्पृह्यस्य परां कोटिं\nबिभ्रतां त्वं प्रभो प्रभुः ॥ ७३ ॥",
+  "scan_page": [
+   96
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "बिभ्रतां: first letter ब, with the inner stroke (crop v074z)."
+  ]
+ },
+ {
+  "n": 76,
+  "printed_number": 74,
+  "kind": "verse",
+  "deva": "ब्रह्मणोऽपि भवान्ब्रह्म\nकस्य नेशस्त्वमीशितुः ।\nजगत्कल्याणकल्याणं\nकियत्त्वमिति वेत्ति कः ॥ ७४ ॥",
+  "scan_page": [
+   97
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
