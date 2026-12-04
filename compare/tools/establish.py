@@ -87,6 +87,13 @@ for i, d in dec.items():
     applied.append(i)
 
 out = [r for r in A if r['n'] not in drop]
+# added 2026-12-04: trailing spaces left by a removed phrase are trimmed; pass B's own doubts on units are carried over
+# (marked "pass B:") so a doubt either reader raised is kept even where both read the same letters.
+B_unc = {r['n']: r.get('uncertain', []) for r in json.load(open('passB/text.json', encoding='utf-8'))}
+for r in out:
+    r['deva'] = '\n'.join(line.rstrip() for line in r['deva'].split('\n')).rstrip()
+    for x in B_unc.get(r['n'], []):
+        r.setdefault('uncertain', []).append('pass B: ' + x)
 for k, r in enumerate(out, 1):
     r['source_unit_A'] = r['n']
     r['n'] = k

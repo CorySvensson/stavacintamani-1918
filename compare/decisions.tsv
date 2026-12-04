@@ -1,0 +1,76 @@
+id	decision	passA	passB	unit_A	evidence
+d001	A	जयत्युल्लासितानन्द-महिमा	जयत्युल्लासितानन्द- महिमा	2	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d002	A	श्रीदयाबोध-परमानन्दसंपदा	श्रीदयाबोध- परमानन्दसंपदा	3	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d003	B	विद्योद्योतितमाहात्म्यः	विद्योद्द्योतितमाहात्म्यः	3	compare/crops/d003_vidyoddyotita_p020.png: the second cluster has the long hooked tail of a second द stacked under द, which the first द्य lacks: द्द्य (ud + dyotita)
+d004	A	द्विष्मस्त्वां	द्विषमस्त्वां	5	compare/crops/d004_dvismas_p024.png (1200 dpi): the ष has no full-height stem of its own before the म bowl (half-form ष्म); 1st plural like स्तुमस् and मन्त्रयामो in the same verse
+d005	A	य-च्छिन्नेष्वच्छिन्नमेव	य- च्छिन्नेष्वच्छिन्नमेव	7	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d006	A	प्रणवोर्ध्वार्धमात्रातोऽ-प्यणवे	प्रणवोर्ध्वार्धमात्रातोऽ- प्यणवे	8	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d007	A	नैर्गुण्य-गुणाय	नैर्गुण्य- गुणाय	8	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d008	A	व्योम-व्यापिनः	व्योम- व्यापिनः	9	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d009	A	निरुपादानसंभार-मभित्तावेव	निरुपादानसंभार- मभित्तावेव	10	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d010	A	मायाजलोदरात्सम्य-गुद्धृत्य	मायाजलोदरात्सम्य- गुद्धृत्य	11	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d011	A	षट्प्रमाणीपरिच्छेद-भेदयोगेऽप्यभेदिने	षट्प्रमाणीपरिच्छेद- भेदयोगेऽप्यभेदिने	12	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d012	A	रम्या-मन्तर्भव	रम्या- मन्तर्भव	13	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d013	A	सोम-कलाकलितशेखरम्	सोम- कलाकलितशेखरम्	14	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d014	A	पुनर्भवभयोच्छेद-दक्षा	पुनर्भवभयोच्छेद- दक्षा	15	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d015	A	त्वत्प्रसादात्त्वदेकाग्र-मनस्कत्वेन	त्वत्प्रसादात्त्वदेकाग्र- मनस्कत्वेन	16	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d016	A	शाखासहस्रविस्तीर्ण-वेदागममयात्मने	शाखासहस्रविस्तीर्ण- वेदागममयात्मने	17	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d017	A	नमोऽनन्तफलोत्पाद-कल्पवृक्षाय	नमोऽनन्तफलोत्पाद- कल्पवृक्षाय	17	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d018	A	सर्गसंहार-तत्तद्धितनियुक्तिषु	सर्गसंहार- तत्तद्धितनियुक्तिषु	19	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d019	A	अनन्यापेक्षसामर्थ्य-शालिने	अनन्यापेक्षसामर्थ्य- शालिने	19	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d020	A	भूति-मुपभोक्तुं	भूति- मुपभोक्तुं	21	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d021	A	निःशेषधीपत्रि-मालालयमयात्मने	निःशेषधीपत्रि- मालालयमयात्मने	24	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d022	A	अज्ञानतिमिरस्यैक-मौषधं	अज्ञानतिमिरस्यैक- मौषधं	25	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d023	A	निःशेष-पुरुषार्थप्रसाधकः	निःशेष- पुरुषार्थप्रसाधकः	26	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d024	A	निरावरणनिर्द्वन्द्व-निश्चलज्ञानसंपदाम्	निरावरणनिर्द्वन्द्व- निश्चलज्ञानसंपदाम्	28	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d025	A	सर्वकृत्सर्व-मसीति	सर्वकृत्सर्व- मसीति	32	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d026	A	कर्तव्य-कोटीश्चित्तस्य	कर्तव्य- कोटीश्चित्तस्य	39	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d027	A	भावत्क-चित्तानन्दे	भावत्क- चित्तानन्दे	39	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d028	A	वाग्जाले-ष्वकरिष्यत्सुधीस्तदा	वाग्जाले- ष्वकरिष्यत्सुधीस्तदा	41	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d029	A	त्रिगुणत्रिपरिस्पन्द-द्वन्द्वग्रस्तं	त्रिगुणात्रिपरिस्पन्द- द्वन्द्वग्रस्तं	47	compare/crops/d029_trigunatri_p069.png: the two-part ण is followed by ONE upright, then त्रि; reference compare/crops/d029_ref2_gunavapti_p078.png (गुणा: TWO uprights before व) and d029_ref_gunavapti_p078.png (अणि: one upright)
+d030	A	दोष-स्त्वामाप्तुं	दोष- स्त्वामाप्तुं	48	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d031	A	तदन्तर्वृत्तयश्चित्रा-स्तवैवेश	तदन्तर्वृत्तयश्चित्रा- स्तवैवेश	51	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d032	A	यावदुत्तरमास्वाद-सहस्रगुणविस्तरः	यावदुत्तरमास्वाद- सहस्रगुणविस्तरः	52	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d033	A	त्वद्भक्तिरसपीयूषा-न्नाथ	त्वद्भक्तिरसपीयूषा- न्नाथ	52	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d034	A	निर्दिष्ट-निःशेषातिशयात्मनः	निर्दिष्ट- निःशेषातिशयात्मनः	55	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d035	A	भवक्षयः	भवत्तयः	57	compare/crops/d035_bhavaksayah_p078.png: the press's old-style क्ष (त-like body with a diagonal tail at lower right); the same form opens the running head क्षेमराज on scan p. 79, beside a true त्त in विवृत्त्युपेत (compare/crops/d035_ksa_reference_runninghead_p079.png)
+d036	A	भवद्भक्ति-कल्पपादपपल्लवाः	भवद्भक्ति- कल्पपादपपल्लवाः	57	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d037	A	प्रसन्नसद्वृत्त-मानसैकनिवासिने	प्रसन्नसद्वृत्त- मानसैकनिवासिने	59	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d038	A	विसृष्टानेकसद्बीज-गर्भं	विसृष्टानेकसद्बीज- गर्भं	61	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d039	A	कर्तु-मसत्त्वं	कर्तु- मसत्त्वं	62	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d040	A	यावा-नानन्दः	यावा- नानन्दः	63	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d041	A	कामाना-मनन्तानां	कामाना- मनन्तानां	65	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d042	A	स्तुमस्त्रिभुवनारम्भ-मूलप्रकृतिमीश्वरम्	स्तुमस्त्रिभुवनारम्भ- मूलप्रकृतिमीश्वरम्	66	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d043	A	वेदात्मिकाज्ञेय-महो	वेदात्मिकाज्ञेय- महो	71	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d044	A	य-स्त्वत्तो	य- स्त्वत्तो	72	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d045	A	भवसंभ्रान्त-भ्रान्तिमुद्भाव्य	भवसंभ्रान्त- भ्रान्तिमुद्भाव्य	73	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d046	A	पर्यन्त-विशेषः	पर्यन्त- विशेषः	74	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d047	A	मुष्णंस्तां	मुष्णांस्तां	74	compare/crops/d047_musnamstam_p095.png: the two-part ण carries the anusvāra and is followed by ONE upright, then स्तां: no ā (test as d029)
+d048	A	मोहमायादि-मलसंक्षालनक्षमाः	मोहमायादि- मलसंक्षालनक्षमाः	78	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d049	A	किमेकस्यामपि	किमेकस्या- मपि	80	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d050	A	मुहुर्मुहुर्जगच्चित्रस्यान्यान्यां	मुहुर्मुहुर्जगच्चित्र- स्यान्यान्यां	82	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d051	A	स्वशक्तिव्यूहसंव्यूढत्रैलोक्यारम्भसंहृतिः	स्वशक्तिव्यूहसंव्यूढ- त्रैलोक्यारम्भसंहृतिः	85	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d052	A	सत्यसंकल्पस्त्वमात्मा	सत्यसंकल्प- स्त्वमात्मा	87	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d053	A	कर्मफलन्यासकृतामैश्वर्यमीश	कर्मफलन्यास- कृतामैश्वर्यमीश	88	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d054	A	यद्यदानन्दमयमेकं	यद्यदानन्द- मयमेकं	91	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d055	A	ऐश्वर्यज्ञानवैराग्य-धर्मेभ्योऽप्युपरि	ऐश्वर्यज्ञानवैराग्य- धर्मेभ्योऽप्युपरि	94	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d056	A	हरप्रणतिमाणिक्य-मुकुटोत्कटमस्तकाः	हरप्रणतिमाणिक्य- मुकुटोत्कटमस्तकाः	96	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d057	A	सर्वविभ्रमनिर्मोक-निष्कम्पममृतह्रदम्	सर्वविभ्रमनिर्मोक- निष्कम्पममृतह्रदम्	97	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d058	A	भवज्ज्ञानाम्बुधेर्मध्य-मध्यासीयापि	भवज्ज्ञानाम्बुधेर्मध्य- मध्यासीयापि	97	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d059	A	निःशेषप्रार्थनीयार्थ-सार्थसिद्धिनिधानतः	निःशेषप्रार्थनीयार्थ- सार्थसिद्धिनिधानतः	101	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d060	A	त्रिलोकीनाथतादान-निर्विनायकशक्तये	त्रिलोकीनाथतादान- निर्विनायकशक्तये	102	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d061	A	यज्ज्योति-स्तत्र	यज्ज्योति- स्तत्र	106	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d062	A	स्थित्युत्पत्तिलयैर्लोक-त्रयस्योपक्रियास्विह	स्थित्युत्पत्तिलयैर्लोक- त्रयस्योपक्रियास्विह	108	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d063	A	कस्त्रात-स्त्रिताप्या	कस्त्रात- स्त्रिताप्या	109	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d064	A	भवद्भक्ति-रकृत्रिमफलोदया	भवद्भक्ति- रकृत्रिमफलोदया	110	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d065	other: य-त्त्वत्कथाकल्पपादपात्	य-त्वत्कथाकल्पपादपात्	य- त्त्वत्कथाकल्पपादपात्	111	compare/crops/d065_ttvatkatha_p119.png: the first akṣara of line 4 has an extra lower-left element (a second त) that a plain त्व lacks; ink heavy; the reading यत्त्वत्कथा is the expected sandhi of yat + tvat; written with the hyphen convention (no space), i.e. pass B's letters
+d066	A	एवैत-दुपरि	एवैत- दुपरि	112	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d067	A	शर्व-सेवाशंसासुधारसः	शर्व- सेवाशंसासुधारसः	113	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d068	A	मुहुर्मुहुरविश्रान्त-स्त्रैलोक्यं	मुहुर्मुहुरविश्रान्त- स्त्रैलोक्यं	114	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d069	A	मलतैलाक्तसंसार-वासनावर्तिदाहिना	मलतैलाक्तसंसार- वासनावर्तिदाहिना	115	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d070	A	स्वामि-न्किं	स्वामि- न्किं	119	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d071	A	त्वत्प्रवेशात्प्रसीदेत्त-दिति	त्वत्प्रवेशात्प्रसीदेत्त- दिति	119	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d072	B	( युगलम् )		120	"( युगलम् )" is printed flush right below the verse as an editorial label marking verses ११७-११८ as a pair; by scope (root verses only) it is recorded in the notes, not in the text
+d073	A	तद्भूया-द्भवद्भावैकभूषणम्	तद्भूया- द्भवद्भावैकभूषणम्	121	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d074	A	भूरि-मनोरथफलप्रदम्	भूरि- मनोरथफलप्रदम्	122	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+d075	A	शंभो-र्भट्टनारायणो	शंभो- र्भट्टनारायणो	122	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
