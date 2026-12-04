@@ -214,5 +214,61 @@
   "notes": [
    "Verse number printed without spaces inside the double daṇḍas."
   ]
+ },
+ {
+  "n": 17,
+  "printed_number": 16,
+  "kind": "verse",
+  "deva": "शाखासहस्रविस्तीर्ण-\nवेदागममयात्मने ।\nनमोऽनन्तफलोत्पाद-\nकल्पवृक्षाय शंभवे ॥ १६ ॥",
+  "scan_page": [
+   39
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 18,
+  "printed_number": 17,
+  "kind": "verse",
+  "deva": "वाङ्मनःकायकर्माणि\nविनियोज्य त्वयि प्रभो ।\nत्वन्मयीभूय निर्द्वन्द्वाः\nकच्चित्स्यामापि कर्हिचित् ॥१७॥",
+  "scan_page": [
+   40
+  ],
+  "scan": "main",
+  "uncertain": [
+   "कर्हिचित्: a small mark beside the repha over हि may or may not be an anusvāra (crop v017z); read as no anusvāra"
+  ],
+  "notes": [
+   "Verse number printed without spaces inside the double daṇḍas."
+  ]
+ },
+ {
+  "n": 19,
+  "printed_number": 18,
+  "kind": "verse",
+  "deva": "जगतां सर्गसंहार-\nतत्तद्धितनियुक्तिषु ।\nअनन्यापेक्षसामर्थ्य-\nशालिने शूलिने नमः ॥१८ ॥",
+  "scan_page": [
+   41
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Verse number printed as ॥१८ ॥ (no space before the digits, a space after)."
+  ]
+ },
+ {
+  "n": 20,
+  "printed_number": 19,
+  "kind": "verse",
+  "deva": "व्यतीतगुणयोगस्य\nमुख्यध्येयस्य धूर्जटेः ।\nनामापि ध्यायतां ध्यानैः\nकिमन्यालम्बनैः फलम् ॥१९॥",
+  "scan_page": [
+   42
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Verse number printed without spaces inside the double daṇḍas."
+  ]
  }
 ]
