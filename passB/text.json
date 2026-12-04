@@ -1565,5 +1565,45 @@
    "Below this verse, set flush right, the label ( युगलम् ) marks verses ११७-११८ as a pair; recorded here, not in deva.",
    "त्वदधिष्ठान: the stem after द is the i-sign of धि."
   ]
+ },
+ {
+  "n": 121,
+  "printed_number": 119,
+  "kind": "verse",
+  "deva": "वचश्चेतश्च कार्यं च\nशरीरं मम यत्प्रभो ।\nत्वत्प्रसादेन तद्भूया-\nद्भवद्भावैकभूषणम् ॥ ११९ ॥",
+  "scan_page": [
+   132
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 122,
+  "printed_number": 120,
+  "kind": "verse",
+  "deva": "स्तवचिन्तामणिं भूरि-\nमनोरथफलप्रदम् ।\nभक्तिलक्ष्म्यालयं शंभो-\nर्भट्टनारायणो व्यधात् ॥ १२० ॥",
+  "scan_page": [
+   133
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Last root verse."
+  ]
+ },
+ {
+  "n": 123,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीमहामाहेश्वराचार्यवर्यश्रीभट्टनारायणविरचितः स्तवचिन्तामणिः\nसमाप्तः ।",
+  "scan_page": [
+   134
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Printed in small type, centred, below Kṣemarāja's closing verses and an ornament rule (crop c001, 600 dpi). The following block naming the commentary (विवृतिश्चात्र ...) and the editor's verses on scan p. 135 are not transcribed."
+  ]
  }
 ]

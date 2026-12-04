@@ -33,3 +33,12 @@ Start: 2026-12-04T05:14Z.
 - 2026-12-04. PRINTED-NUMBER ANOMALY: the 47th verse (scan p. 70) and the 48th verse (scan p. 71) are both printed ४७; the commentary closing each also ends ॥ ४७ ॥. From the 48th verse on, printed numbers are one below the running sequence (the double २२ earlier had been followed by a correct २३).
 - 2026-12-04. Main scan p. 101 has running head ८७; main p. 102 continues the text. Printed pp. ८८-९७ read from scan_dli.pdf pp. 101-110 per the amendment; the running heads seen on scan_dli p. 100 (८७) and p. 101 (८८) confirm DLI page = printed page + 13. The DLI scan is bilevel; where its tops of letters are lost this is marked in "uncertain".
 - 2026-12-04. The label "( युगलम् )" printed flush right under verse ११८ (scan p. 127) is recorded in that record's notes, not in deva.
+- 2026-12-04. Colophon record: the small-type line "इति श्रीमहामाहेश्वराचार्यवर्यश्रीभट्टनारायणविरचितः स्तवचिन्तामणिः समाप्तः ।" on scan p. 134. Kṣemarāja's closing verses above it (numbered १-३), the block naming the commentary below it, and the editor's verses on scan p. 135 are not transcribed.
+
+## End
+
+End: 2026-12-04T07:40Z.
+
+Extent: main scan pp. 15-134 (title p. 15, first root verse p. 16, last root verse p. 133, colophon p. 134); printed pp. ८८-९७ from scan_dli.pdf pp. 101-110 (records 80-91). Main scan pp. 101 (printed ८७) and 102 (printed ९८) bracket the gap.
+
+Counts: 123 records = 1 heading + 121 verses + 1 colophon. Printed verse numbers run १ to १२०; 121 verses because ४७ is printed twice (the double २२ at the 21st/22nd verses is absorbed by the 21st verse being printed २२ instead of २१, so the run २०, २२, २२, २३ has no २१). Seven records carry an "uncertain" entry (n = 4, 43, 50, 65, 82, 107, 111).
