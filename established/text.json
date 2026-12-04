@@ -48,7 +48,7 @@
   "uncertain": [],
   "notes": [
    "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (श्रीदयाबोध-). Crop v002_p020.png.",
-   "established d003: B -> विद्योद्द्योतितमाहात्म्यः; compare/crops/d003_vidyoddyotita_p020.png: the second cluster has the long hooked tail of a second द stacked under द, which the first द्य lacks: द्द्य (ud + dyotita)"
+   "established d003: B -> विद्योद्द्योतितमाहात्म्यः; compare/crops/d003_vidyoddyotita_p020.png (pass B zoom, 1000 dpi): the second cluster has the long hooked tail of a second द stacked under द, which the first द्य lacks: द्द्य (ud + dyotita)"
   ],
   "footnotes": [],
   "settled": [
@@ -1451,7 +1451,7 @@
   "printed_number": "७८",
   "kind": "verse",
   "scan": "dli",
-  "deva": "अष्टमूर्ते किमेकस्यामपि मूर्तौ न नः स्थितिम् । शाश्वतीं कुरुषे यद्वा तुष्टः सर्वं करिष्यसि ॥ ७८ ॥",
+  "deva": "अष्टमूर्ते किमेकस्या-मपि मूर्तौ न नः स्थितिम् । शाश्वतीं कुरुषे यद्वा तुष्टः सर्वं करिष्यसि ॥ ७८ ॥",
   "scan_page": [
    101
   ],
@@ -1459,7 +1459,8 @@
   "uncertain": [],
   "notes": [
    "From the second scan: scan_page refers to source/scan_dli.pdf (see PROTOCOL amendment 2026-12-03 and METHOD). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (किमेकस्या-). Crop dli_v080_p101.png.",
-   "यद्वा: द over व (800 dpi); सर्वं with repha and anusvāra (800 dpi)."
+   "यद्वा: द over व (800 dpi); सर्वं with repha and anusvāra (800 dpi).",
+   "established d049: other -> किमेकस्या-मपि; the line-end hyphen is printed (scan_dli p. 101, checked by the independent review 2026-12-04); pass A omitted it from its text (its own note records it); kept as printed, with no space after the hyphen (CONVENTIONS.md)"
   ],
   "footnotes": [],
   "settled": [
@@ -1490,7 +1491,7 @@
   "printed_number": "८०",
   "kind": "verse",
   "scan": "dli",
-  "deva": "मुहुर्मुहुर्जगच्चित्रस्यान्यान्यां स्थितिमूहितुम् । शक्तिर्या ते तया नाथ को मनस्वी न विस्मितः ॥ ८० ॥",
+  "deva": "मुहुर्मुहुर्जगच्चित्र-स्यान्यान्यां स्थितिमूहितुम् । शक्तिर्या ते तया नाथ को मनस्वी न विस्मितः ॥ ८० ॥",
   "scan_page": [
    102
   ],
@@ -1503,7 +1504,8 @@
   ],
   "notes": [
    "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (चित्र-). Crop dli_v082_p102.png; line 1 checked at 1200 dpi (the scan is bitonal, so contrast cannot recover the missing top).",
-   "The printed index of root verses (scan p. 12 of source/scan.pdf, used for order only) lists this verse as the 80th, on printed p. ८९, between वस्तुतत्त्वं and दुष्करं."
+   "The printed index of root verses (scan p. 12 of source/scan.pdf, used for order only) lists this verse as the 80th, on printed p. ८९, between वस्तुतत्त्वं and दुष्करं.",
+   "established d050: other -> मुहुर्मुहुर्जगच्चित्र-स्यान्यान्यां; the line-end hyphen is printed (scan_dli p. 102, checked by the independent review 2026-12-04); pass A omitted it from its text (its own note records it); kept as printed, with no space after the hyphen (CONVENTIONS.md)"
   ],
   "footnotes": [],
   "settled": [
@@ -1552,7 +1554,7 @@
   "printed_number": "८३",
   "kind": "verse",
   "scan": "dli",
-  "deva": "भवानिव भवानेव भवेद्यदि परं भव । स्वशक्तिव्यूहसंव्यूढत्रैलोक्यारम्भसंहृतिः ॥ ८३ ॥",
+  "deva": "भवानिव भवानेव भवेद्यदि परं भव । स्वशक्तिव्यूहसंव्यूढ-त्रैलोक्यारम्भसंहृतिः ॥ ८३ ॥",
   "scan_page": [
    105
   ],
@@ -1560,7 +1562,8 @@
   "uncertain": [],
   "notes": [
    "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (संव्यूढ-). Crop dli_v085_p105.png.",
-   "भवेद्यदि: the stroke after द्य is the stem of the ि of दि. संहृतिः: ह with the open curl inside (हृ), 1600 dpi."
+   "भवेद्यदि: the stroke after द्य is the stem of the ि of दि. संहृतिः: ह with the open curl inside (हृ), 1600 dpi.",
+   "established d051: other -> स्वशक्तिव्यूहसंव्यूढ-त्रैलोक्यारम्भसंहृतिः; the line-end hyphen is printed (scan_dli p. 105, checked by the independent review 2026-12-04); pass A omitted it from its text (its own note records it); kept as printed, with no space after the hyphen (CONVENTIONS.md)"
   ],
   "footnotes": [],
   "settled": [
@@ -1591,7 +1594,7 @@
   "printed_number": "८५",
   "kind": "verse",
   "scan": "dli",
-  "deva": "भारूपः सत्यसंकल्पस्त्वमात्मा यस्य सोऽप्यहम् । संसारीति किमीशैष स्वप्नः सोऽपि कुतस्त्वयि ॥ ८५ ॥",
+  "deva": "भारूपः सत्यसंकल्प-स्त्वमात्मा यस्य सोऽप्यहम् । संसारीति किमीशैष स्वप्नः सोऽपि कुतस्त्वयि ॥ ८५ ॥",
   "scan_page": [
    106
   ],
@@ -1599,7 +1602,8 @@
   "uncertain": [],
   "notes": [
    "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (संकल्प-). Crop dli_v087_p106.png.",
-   "A thin short vertical mark after किमीशैष (line 3), lower and lighter than a daṇḍa, is taken as a raised space, not a daṇḍa (1200 dpi). कुतस्त्वयि: the stroke after त्व is the stem of the ि of यि."
+   "A thin short vertical mark after किमीशैष (line 3), lower and lighter than a daṇḍa, is taken as a raised space, not a daṇḍa (1200 dpi). कुतस्त्वयि: the stroke after त्व is the stem of the ि of यि.",
+   "established d052: other -> सत्यसंकल्प-स्त्वमात्मा; the line-end hyphen is printed (scan_dli p. 106, checked by the independent review 2026-12-04); pass A omitted it from its text (its own note records it); kept as printed, with no space after the hyphen (CONVENTIONS.md)"
   ],
   "footnotes": [],
   "settled": [
@@ -1612,7 +1616,7 @@
   "printed_number": "८६",
   "kind": "verse",
   "scan": "dli",
-  "deva": "तदभङ्गि तदग्राम्यं तदेकमुपपत्तिमत् । त्वयि कर्मफलन्यासकृतामैश्वर्यमीश यत् ॥ ८६ ॥",
+  "deva": "तदभङ्गि तदग्राम्यं तदेकमुपपत्तिमत् । त्वयि कर्मफलन्यास-कृतामैश्वर्यमीश यत् ॥ ८६ ॥",
   "scan_page": [
    108
   ],
@@ -1620,7 +1624,8 @@
   "uncertain": [],
   "notes": [
    "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (न्यास-). Crop dli_v088_p108.png. No root verse on printed p. ९४ (scan_dli p. 107, commentary only).",
-   "तदभङ्गि, तदग्राम्यं: the tail of द is not a virāma; ङ्गि with ङ over ग (1200 dpi). उपपत्तिमत्: the stroke after प is the stem of the ि of त्ति."
+   "तदभङ्गि, तदग्राम्यं: the tail of द is not a virāma; ङ्गि with ङ over ग (1200 dpi). उपपत्तिमत्: the stroke after प is the stem of the ि of त्ति.",
+   "established d053: other -> कर्मफलन्यास-कृतामैश्वर्यमीश; the line-end hyphen is printed (scan_dli p. 108, checked by the independent review 2026-12-04); pass A omitted it from its text (its own note records it); kept as printed, with no space after the hyphen (CONVENTIONS.md)"
   ],
   "footnotes": [],
   "settled": [
@@ -1669,7 +1674,7 @@
   "printed_number": "८९",
   "kind": "verse",
   "scan": "dli",
-  "deva": "निर्भयं यद्यदानन्दमयमेकं यदव्ययम् । पदं देह्येहि मे देव तूर्णं तत्किं प्रतीक्षसे ॥ ८९ ॥",
+  "deva": "निर्भयं यद्यदानन्द-मयमेकं यदव्ययम् । पदं देह्येहि मे देव तूर्णं तत्किं प्रतीक्षसे ॥ ८९ ॥",
   "scan_page": [
    110
   ],
@@ -1677,7 +1682,8 @@
   "uncertain": [],
   "notes": [
    "From the second scan (source/scan_dli.pdf). Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (आनन्द-). Crop dli_v091_p110.png. Last verse of the scan gap: its commentary runs on to printed p. ९८ (scan p. 102 of source/scan.pdf), where record 92 follows.",
-   "देह्येहि: ह्य with the e-stroke, then ि on ह (1200 dpi). तत्किं: the stroke after त is the stem of the ि of त्कि. प्रतीक्षसे with the old-style क्ष."
+   "देह्येहि: ह्य with the e-stroke, then ि on ह (1200 dpi). तत्किं: the stroke after त is the stem of the ि of त्कि. प्रतीक्षसे with the old-style क्ष.",
+   "established d054: other -> यद्यदानन्द-मयमेकं; the line-end hyphen is printed (scan_dli p. 110, checked by the independent review 2026-12-04); pass A omitted it from its text (its own note records it); kept as printed, with no space after the hyphen (CONVENTIONS.md)"
   ],
   "footnotes": [],
   "settled": [
@@ -2044,7 +2050,7 @@
   ],
   "notes": [
    "Four printed lines, lines 2 and 4 indented; line 3 ends with a hyphen (य-). Crop v110_p119.png. चक्षु and ईक्ष्यसे with the old-style क्ष.",
-   "established d065: other -> य-त्त्वत्कथाकल्पपादपात्; compare/crops/d065_ttvatkatha_p119.png: the first akṣara of line 4 has an extra lower-left element (a second त) that a plain त्व lacks; ink heavy; the reading यत्त्वत्कथा is the expected sandhi of yat + tvat; written with the hyphen convention (no space), i.e. pass B's letters"
+   "established d065: other -> य-त्त्वत्कथाकल्पपादपात्; compare/crops/d065_ttvatkatha_p119.png (1200 dpi): the first akṣara of line 4 has an extra lower-left element (a second त) that a plain त्व lacks; ink heavy; the reading यत्त्वत्कथा is the expected sandhi of yat + tvat; written with the hyphen convention (no space), i.e. pass B's letters"
   ],
   "footnotes": [],
   "settled": [
