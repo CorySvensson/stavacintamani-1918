@@ -37,7 +37,7 @@ Start: 2026-12-04T05:14Z.
 
 ## End
 
-End: 2026-12-04T07:40Z.
+End: 2026-12-04T05:40Z.
 
 Extent: main scan pp. 15-134 (title p. 15, first root verse p. 16, last root verse p. 133, colophon p. 134); printed pp. ८८-९७ from scan_dli.pdf pp. 101-110 (records 80-91). Main scan pp. 101 (printed ८७) and 102 (printed ९८) bracket the gap.
 
