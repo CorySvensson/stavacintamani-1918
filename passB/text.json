@@ -322,5 +322,67 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 25,
+  "printed_number": 24,
+  "kind": "verse",
+  "deva": "अज्ञानतिमिरस्यैक-\nमौषधं संस्मृतिस्तव ।\nभव तत्तत्प्रदानेन\nप्रसादः क्रियतां मयि ॥ २४ ॥",
+  "scan_page": [
+   47
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 26,
+  "printed_number": 25,
+  "kind": "verse",
+  "deva": "नम ईशाय निःशेष-\nपुरुषार्थप्रसाधकः ।\nप्रणन्तव्यः प्रणामोऽपि\nयदीय इह धीमताम् ॥ २५ ॥",
+  "scan_page": [
+   47
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 27,
+  "printed_number": 26,
+  "kind": "verse",
+  "deva": "मग्नैर्भीमे भवाम्भोधौ\nनिलये दुःखयादसाम् ।\nभक्तिचिन्तामणिं शार्वं\nततः प्राप्य न किं जितम् ॥२६॥",
+  "scan_page": [
+   48
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "शार्वं: repha and anusvāra both present (crop v026z)."
+  ]
+ },
+ {
+  "n": 28,
+  "printed_number": 27,
+  "kind": "verse",
+  "deva": "निरावरणनिर्द्वन्द्व-\nनिश्चलज्ञानसंपदाम् ।\nज्ञेयोऽसि किल केऽप्येते\nये त्वां जानन्ति धूर्जटे ॥२७॥",
+  "scan_page": [
+   49
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 29,
+  "printed_number": 28,
+  "kind": "verse",
+  "deva": "निर्गुणोऽपि गुणज्ञानां\nज्ञेय एको जयत्यजः ।\nनिष्कामोऽपि प्रकृत्या यः\nकामनानां परं फलम् ॥२८॥",
+  "scan_page": [
+   50
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
