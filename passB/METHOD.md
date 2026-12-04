@@ -27,3 +27,6 @@ Start: 2026-12-04T05:14Z.
 
 - 2026-12-04. Root verses identified by type size: the work's verses are in the largest body type, introduced by Kṣemarāja's prose ("... āha" etc.) and followed by commentary in smaller type. Kṣemarāja's own four opening verses on scan pp. 15-16 (numbered १-४ in a medium type, beginning on p. 15 after the title) are commentary matter and are NOT transcribed.
 - 2026-12-04. Heading record: the title block of scan p. 15, "अथ / स्तवचिन्तामणिः । / श्रीभट्टनारायणविरचितः ।". Excluded from it: the invocation line above the ornament ("ओं नमः ..."), which stands over the whole book including the commentary, and the line "श्रीक्षेमराजकृतविवृत्युपेतः ।", which names the commentary.
+- 2026-12-04. Spacing inside the verse-number daṇḍas varies in the print (`॥ १६ ॥`, `॥१७॥`, `॥१८ ॥`); each is written as printed.
+- 2026-12-04. Digit forms of the large type: १ has the closed upper loop with a tail; २ has the open hook, a small lower loop and a long tail. Compared side by side at 1600 dpi whenever a number is doubtful.
+- 2026-12-04. PRINTED-NUMBER ANOMALY: the 21st verse (scan p. 44) is printed ॥२२॥, and the 22nd verse (scan p. 45) is also printed ॥ २२ ॥. Both recorded as 22 (printed_number), with notes. The commentary after the 21st verse ends with २१ (scan p. 45).

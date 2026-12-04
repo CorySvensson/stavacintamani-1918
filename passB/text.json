@@ -236,11 +236,10 @@
    40
   ],
   "scan": "main",
-  "uncertain": [
-   "कर्हिचित्: a small mark beside the repha over हि may or may not be an anusvāra (crop v017z); read as no anusvāra"
-  ],
+  "uncertain": [],
   "notes": [
-   "Verse number printed without spaces inside the double daṇḍas."
+   "Verse number printed without spaces inside the double daṇḍas.",
+   "कर्हिचित्: the curl over हि is the repha joined to the i-sign (same form as अर्चितो, crop v022z), not an anusvāra (crop v017z)."
   ]
  },
  {
@@ -270,5 +269,58 @@
   "notes": [
    "Verse number printed without spaces inside the double daṇḍas."
   ]
+ },
+ {
+  "n": 21,
+  "printed_number": 20,
+  "kind": "verse",
+  "deva": "नमो नमः शिवायेति\nमन्त्रसामर्थ्यमाश्रिताः ।\nश्लाघ्यास्ते शाम्भवीं भूति-\nमुपभोक्तुं य उद्यताः ॥ २० ॥",
+  "scan_page": [
+   43
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 22,
+  "printed_number": 22,
+  "kind": "verse",
+  "deva": "कः पन्था येन न प्राप्यः\nका च वाङ्नोच्यसे यया ।\nकिं ध्यानं येन न ध्येयः\nकिं वा किं नासि यत्प्रभो ॥२२॥",
+  "scan_page": [
+   44
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "sic: verse number printed ॥२२॥ (both digits are the २ form of this type, compared with २० and २३ at 1600 dpi, crops v021z, v020z, v023z); it is the 21st verse in sequence, and the commentary closing it on scan p. 45 ends ॥ २१ ॥ (crop v021c). The next verse is also printed २२.",
+   "Verse number printed without spaces inside the double daṇḍas."
+  ]
+ },
+ {
+  "n": 23,
+  "printed_number": 22,
+  "kind": "verse",
+  "deva": "अर्चितोऽयमयं ध्यात\nएष तोषित इत्ययम् ।\nरसः स्रोतःसहस्रेण\nत्वयि मे भव वर्धताम् ॥ २२ ॥",
+  "scan_page": [
+   45
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Second verse printed with the number २२ (the preceding verse on scan p. 44 is also printed २२)."
+  ]
+ },
+ {
+  "n": 24,
+  "printed_number": 23,
+  "kind": "verse",
+  "deva": "नमो निःशेषधीपत्रि-\nमालालयमयात्मने ।\nनाथाय स्थाणवे तुभ्यं\nनागयज्ञोपवीतिने ॥ २३ ॥",
+  "scan_page": [
+   46
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
