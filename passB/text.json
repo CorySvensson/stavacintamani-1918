@@ -1372,5 +1372,59 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 106,
+  "printed_number": 104,
+  "kind": "verse",
+  "deva": "ज्योतिषामपि यज्ज्योति-\nस्तत्र त्वद्धाम्नि धावतः ।\nचित्तस्येश तमःस्पर्शो\nमन्ये वन्ध्यात्मजानुजः ॥ १०४ ॥",
+  "scan_page": [
+   114
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 107,
+  "printed_number": 105,
+  "kind": "verse",
+  "deva": "मन्ये न्यस्तपदः सोऽपि\nक्षेम्ये मोक्षस्य वर्त्मनि ।\nमनोरथः स्थितो यस्य\nसेविष्ये शिवमित्ययम् ॥ १०५ ॥",
+  "scan_page": [
+   115
+  ],
+  "scan": "main",
+  "uncertain": [
+   "शिवमित्ययम्: the व carries a small inner tick that could make it look like ब; read as व (crop v106z)"
+  ],
+  "notes": []
+ },
+ {
+  "n": 108,
+  "printed_number": 106,
+  "kind": "verse",
+  "deva": "स्थित्युत्पत्तिलयैर्लोक-\nत्रयस्योपक्रियास्विह ।\nएकैवेश भवच्छक्तिः\nस्वतन्त्रं तन्त्रमीक्षते ॥ १०६ ॥",
+  "scan_page": [
+   116
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "उपक्रिया: the stem after प is the i-sign of क्रि."
+  ]
+ },
+ {
+  "n": 109,
+  "printed_number": 107,
+  "kind": "verse",
+  "deva": "त्रिलोक्यामिह कस्त्रात-\nस्त्रिताप्या नोपतापितः ।\nतस्मै नमोस्तु ते यस्त्वं\nतन्निर्वाणामृतह्रदः ॥ १०७ ॥",
+  "scan_page": [
+   117
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "sic: नमोस्तु printed without avagraha."
+  ]
  }
 ]
