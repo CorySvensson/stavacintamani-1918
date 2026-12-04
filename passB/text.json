@@ -860,5 +860,67 @@
   "notes": [
    "A stray dot and speck below and after भोक्त्रे (not letters)."
   ]
+ },
+ {
+  "n": 66,
+  "printed_number": 64,
+  "kind": "verse",
+  "deva": "स्तुमस्त्रिभुवनारम्भ-\nमूलप्रकृतिमीश्वरम् ।\nलिप्सेरन्नोपकारं के\nयतः संपूर्णधर्मणः ॥ ६४ ॥",
+  "scan_page": [
+   87
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 67,
+  "printed_number": 65,
+  "kind": "verse",
+  "deva": "महत्स्वप्यर्थकृच्छ्रेषु\nमोहौघमलिनीकृताः ।\nस्मृते यस्मिन् प्रसीदन्ति\nमतयस्तं शिवं स्तुमः ॥ ६५ ॥",
+  "scan_page": [
+   88
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 68,
+  "printed_number": 66,
+  "kind": "verse",
+  "deva": "प्रभो भवत एवेह\nप्रभुशक्तिरभङ्गुरा ।\nयदिच्छया प्रतायेते\nत्रैलोक्यस्य लयोदयौ ॥ ६६ ॥",
+  "scan_page": [
+   89
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "अभङ्गुरा: printed with a visible virāma under ङ before गु; written as the ordinary conjunct."
+  ]
+ },
+ {
+  "n": 69,
+  "printed_number": 67,
+  "kind": "verse",
+  "deva": "कुकर्मापि यमुद्दिश्य\nदेवं स्यात्सुकृतं परम् ।\nसुकृतस्यापि सौकृत्यं\nयतोऽन्यत्र न सोऽसि भोः ॥६७॥",
+  "scan_page": [
+   89
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 70,
+  "printed_number": 68,
+  "kind": "verse",
+  "deva": "एष मुष्ट्या गृहीतोऽसि\nदृष्ट एष क्व यासि नः ।\nइति भक्तिरसाध्माता\nधन्या धावन्ति धूर्जटिम् ॥६८॥",
+  "scan_page": [
+   90
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
