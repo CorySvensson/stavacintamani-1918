@@ -1085,5 +1085,59 @@
   "scan": "dli",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 84,
+  "printed_number": 82,
+  "kind": "verse",
+  "deva": "जयन्ति गीतयो यासां\nस गेयः परमेश्वरः ।\nयन्नाम्नापि महात्मानः\nकीर्यन्ते पुलकाङ्कुरैः ॥ ८२ ॥",
+  "scan_page": [
+   104
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": [
+   "पुलकाङ्कुरैः: printed with a visible virāma under ङ; written as the ordinary conjunct."
+  ]
+ },
+ {
+  "n": 85,
+  "printed_number": 83,
+  "kind": "verse",
+  "deva": "भवानिव भवानेव\nभवेद्यदि परं भव ।\nस्वशक्तिव्यूहसंव्यूढ-\nत्रैलोक्यारम्भसंहृतिः ॥ ८३ ॥",
+  "scan_page": [
+   105
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 86,
+  "printed_number": 84,
+  "kind": "verse",
+  "deva": "मन्त्रोऽसि मन्त्रणीयोऽसि\nमन्त्री त्वत्तः कुतोऽपरः ।\nस मह्यं देहि तं मन्त्रं\nत्वन्मन्त्रः स्यां यथा प्रभो ॥ ८४ ॥",
+  "scan_page": [
+   105
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": [
+   "A stray vertical mark (spacing material) before देहि; not a letter."
+  ]
+ },
+ {
+  "n": 87,
+  "printed_number": 85,
+  "kind": "verse",
+  "deva": "भारूपः सत्यसंकल्प-\nस्त्वमात्मा यस्य सोऽप्यहम् ।\nसंसारीति किमीशैष\nस्वप्नः सोऽपि कुतस्त्वयि ॥ ८५ ॥",
+  "scan_page": [
+   106
+  ],
+  "scan": "dli",
+  "uncertain": [],
+  "notes": [
+   "After किमीशैष a wide gap and a faint short vertical mark stand where no punctuation belongs (stray spacing material); not transcribed."
+  ]
  }
 ]
