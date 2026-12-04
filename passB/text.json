@@ -575,5 +575,60 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 45,
+  "printed_number": 44,
+  "kind": "verse",
+  "deva": "महतीयमहो माया\nतव मायिन्ययावृतः ।\nत्वद्ध्याननिधिलाभेऽपि\nमुग्धो लोकः श्लथायते ॥ ४४ ॥",
+  "scan_page": [
+   67
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Extra space before the closing double daṇḍa as printed."
+  ]
+ },
+ {
+  "n": 46,
+  "printed_number": 45,
+  "kind": "verse",
+  "deva": "आरम्भे भव सर्वत्र\nकर्म वा करणादि वा ।\nविश्वमस्तु स्वतन्त्रस्तु\nकर्ता तत्रैकको भवान् ॥४५ ॥",
+  "scan_page": [
+   67
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "विश्वमस्तु: the type is spaced apart after वि (वि श्व) as printed; read as one word.",
+   "Verse number printed ॥४५ ॥."
+  ]
+ },
+ {
+  "n": 47,
+  "printed_number": 46,
+  "kind": "verse",
+  "deva": "त्रिगुणात्रिपरिस्पन्द-\nद्वन्द्वग्रस्तं जगत्त्रयम् ।\nउद्धर्तुं भवतोऽन्यस्य\nकस्य शक्तिः कृपाथ वा ॥ ४६ ॥",
+  "scan_page": [
+   69
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "जगत्त्रयम्: the त्त्र ligature (same form as चेत्त्रिलोकीयं in verse 39), not plain त्र (crops v046z, v039z, v042y)."
+  ]
+ },
+ {
+  "n": 48,
+  "printed_number": 47,
+  "kind": "verse",
+  "deva": "दोषोऽपि देव को दोष-\nस्त्वामाप्तुं यः समास्थितः ।\nगुणोऽपि च गुणः को नु\nत्वां नाप्तुं यः समास्थितः ॥ ४७ ॥",
+  "scan_page": [
+   70
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
