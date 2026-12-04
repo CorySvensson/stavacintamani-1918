@@ -74,3 +74,4 @@ d072	B	( युगलम् )		120	"( युगलम् )" is printed flush rig
 d073	A	तद्भूया-द्भवद्भावैकभूषणम्	तद्भूया- द्भवद्भावैकभूषणम्	121	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
 d074	A	भूरि-मनोरथफलप्रदम्	भूरि- मनोरथफलप्रदम्	122	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
 d075	A	शंभो-र्भट्टनारायणो	शंभो- र्भट्टनारायणो	122	line-end hyphen: same letters; convention (CONVENTIONS.md): the hyphen joins the parts of a compound with no space
+c001	other: यत्प्रसत्तेः	यत्प्रसक्तेः		100	cross-check pointer X20, re-read on the page (scan p. 109): the conjunct is the press's त्त (त body with the lower-left loop), not क्त; reference क्त in भक्ति on scan p. 133 has the क's own crossing loop; crops compare/crops/x20_prasatteh_p109.png and x20_ref_bhakti_p133.png. Both passes had read क्त.

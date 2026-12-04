@@ -4,6 +4,7 @@ compare/CONVENTIONS.md) by applying every row of compare/decisions.tsv.
 
 - dNNN rows settle reading differences (compare/differences.tsv): the passA word(s) in unit_A are replaced by the decided
   reading (A = keep, B = pass B's reading, 'other: X' = X). A deletion to an empty reading removes the unit.
+- cNNN rows apply a correction found by the outside cross-check (compare/CROSSCHECK.md), re-read on the page.
 - fNNN rows settle footnote differences: the footnote of unit_A whose text equals passA is replaced by the decided text.
 - Footnotes are carried over from pass A's units.
 Stops with an error if any difference in compare/differences.tsv has no decision row, if any decision is 'unresolved', or
@@ -49,7 +50,7 @@ for i, d in dec.items():
         die(f'{i}: unit {n} not in pass A')
     u = by_n[n]
     u.setdefault('settled', []).append(i)   # every decision taken on this unit, including those where pass A stood
-    if i.startswith('d'):
+    if i[0] in 'dc':   # c rows (added 2026-12-04): corrections found by the outside cross-check, settled on the page
         if i in diffs and (diffs[i]['passA'] != d['passA'] or diffs[i]['passB'] != d['passB']):
             die(f'{i}: decisions.tsv does not match differences.tsv')
         if new == '' and u['deva'].strip() == d['passA']:
@@ -102,7 +103,7 @@ for k, r in enumerate(out, 1):
 def norm(s): return ' '.join(re.sub(r'\s*([।॥])\s*', r' \1 ', s or '').split())
 stream = ' '.join(norm(r['deva']) for r in out).split()
 for i, d in dec.items():
-    if not i.startswith('d'):
+    if i[0] not in 'dc':
         continue
     new = chosen(d)
     if new and not (new in stream or (' ' in new and f' {norm(new)} ' in ' ' + ' '.join(stream) + ' ')):

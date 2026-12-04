@@ -1831,16 +1831,20 @@
   "n": 100,
   "printed_number": "९८",
   "kind": "verse",
-  "deva": "कीर्तनेऽप्यमृतौघस्य यत्प्रसक्तेः फलं तव । तत्पातुमपि कोऽन्योऽलं किमु दातुं जगत्पते ॥ ९८ ॥",
+  "deva": "कीर्तनेऽप्यमृतौघस्य यत्प्रसत्तेः फलं तव । तत्पातुमपि कोऽन्योऽलं किमु दातुं जगत्पते ॥ ९८ ॥",
   "scan_page": [
    109
   ],
   "printed_page": "१०५",
   "uncertain": [],
   "notes": [
-   "Four printed lines, lines 2 and 4 indented. Crop v099_p109.png."
+   "Four printed lines, lines 2 and 4 indented. Crop v099_p109.png.",
+   "established c001: other -> यत्प्रसत्तेः; cross-check pointer X20, re-read on the page (scan p. 109): the conjunct is the press's त्त (त body with the lower-left loop), not क्त; reference क्त in भक्ति on scan p. 133 has the क's own crossing loop; crops compare/crops/x20_prasatteh_p109.png and x20_ref_bhakti_p133.png. Both passes had read क्त."
   ],
   "footnotes": [],
+  "settled": [
+   "c001"
+  ],
   "source_unit_A": 100
  },
  {
