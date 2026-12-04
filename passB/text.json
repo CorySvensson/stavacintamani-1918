@@ -630,5 +630,71 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 49,
+  "printed_number": 47,
+  "kind": "verse",
+  "deva": "रागोऽप्यस्तु जगन्नाथ\nमम त्वय्येव यः स्थितः ।\nलोभायापि नमस्तस्मै\nत्वल्लाभालम्बनाय मे ॥ ४७ ॥",
+  "scan_page": [
+   71
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "sic: printed ॥ ४७ ॥ again (crop v048z); the preceding verse on scan p. 70 is also printed ४७. This is the 48th verse in sequence; from here the printed numbers run one below the sequence."
+  ]
+ },
+ {
+  "n": 50,
+  "printed_number": 48,
+  "kind": "verse",
+  "deva": "अहो महदिदं कर्म\nदेव त्वद्भावनात्मकम् ।\nआब्रह्मक्रिमि यस्मिन्नो\nमुक्तयेऽधिक्रियेत कः ॥ ४८ ॥",
+  "scan_page": [
+   71
+  ],
+  "scan": "main",
+  "uncertain": [
+   "क्रियेत: the final त shows a short inner tick at the bowl that could be read as the त्त form; read as a type nick, त (crops v049z, v049y)"
+  ],
+  "notes": []
+ },
+ {
+  "n": 51,
+  "printed_number": 49,
+  "kind": "verse",
+  "deva": "आरम्भः सर्वकार्याणां\nपर्यन्तः सर्वकर्मणाम् ।\nतदन्तर्वृत्तयश्चित्रा-\nस्तवैवेश धियः पथि ॥ ४९ ॥",
+  "scan_page": [
+   72
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "The line-end hyphen after चित्रा is printed short and raised, like a dot; written as a hyphen."
+  ]
+ },
+ {
+  "n": 52,
+  "printed_number": 50,
+  "kind": "verse",
+  "deva": "यावदुत्तरमास्वाद-\nसहस्रगुणविस्तरः ।\nत्वद्भक्तिरसपीयूषा-\nन्नाथ नान्यत्र दृश्यते ॥ ५० ॥",
+  "scan_page": [
+   73
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 53,
+  "printed_number": 51,
+  "kind": "verse",
+  "deva": "उपसंहृतकामाय\nकामायतिमतन्वते ।\nअवतंसितसोमाय\nसोमाय स्वामिने नमः ॥ ५१ ॥",
+  "scan_page": [
+   74
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]

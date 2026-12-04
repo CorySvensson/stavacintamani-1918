@@ -30,3 +30,4 @@ Start: 2026-12-04T05:14Z.
 - 2026-12-04. Spacing inside the verse-number daṇḍas varies in the print (`॥ १६ ॥`, `॥१७॥`, `॥१८ ॥`); each is written as printed.
 - 2026-12-04. Digit forms of the large type: १ has the closed upper loop with a tail; २ has the open hook, a small lower loop and a long tail. Compared side by side at 1600 dpi whenever a number is doubtful.
 - 2026-12-04. PRINTED-NUMBER ANOMALY: the 21st verse (scan p. 44) is printed ॥२२॥, and the 22nd verse (scan p. 45) is also printed ॥ २२ ॥. Both recorded as 22 (printed_number), with notes. The commentary after the 21st verse ends with २१ (scan p. 45).
+- 2026-12-04. PRINTED-NUMBER ANOMALY: the 47th verse (scan p. 70) and the 48th verse (scan p. 71) are both printed ४७; the commentary closing each also ends ॥ ४७ ॥. From the 48th verse on, printed numbers are one below the running sequence (the double २२ earlier had been followed by a correct २३).
