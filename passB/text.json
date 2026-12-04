@@ -806,5 +806,59 @@
    "सद्बीज: stacked द over ब with the inner stroke (crop v060z).",
    "संहर्तुं: anusvāra beside the repha (crop v060y)."
   ]
+ },
+ {
+  "n": 62,
+  "printed_number": 60,
+  "kind": "verse",
+  "deva": "नमः सदसतां कर्तु-\nमसत्त्वं सत्त्वमेव वा ।\nस्वतन्त्रायास्वतन्त्राय\nव्ययैश्वर्यैकशालिने ॥ ६० ॥",
+  "scan_page": [
+   84
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 63,
+  "printed_number": 61,
+  "kind": "verse",
+  "deva": "त्रैलोक्येऽप्यत्र यो यावा-\nनानन्दः कश्चिदीक्ष्यते ।\nस बिन्दुर्यस्य तं वन्दे\nदेवमानन्दसागरम् ॥ ६१ ॥",
+  "scan_page": [
+   85
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after यावा printed short and raised."
+  ]
+ },
+ {
+  "n": 64,
+  "printed_number": 62,
+  "kind": "verse",
+  "deva": "अहो ब्रह्मादयो धन्या\nये विमुक्तान्यसंकथम् ।\nनमो नमः शिवायेति\nजपन्त्याह्लादविह्वलाः ॥ ६२ ॥",
+  "scan_page": [
+   86
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 65,
+  "printed_number": 63,
+  "kind": "verse",
+  "deva": "निष्कामायापि कामाना-\nमनन्तानां विधायिने ।\nअनादित्वेऽपि विश्वस्य\nभोक्त्रे भव नमोऽस्तु ते ॥ ६३ ॥",
+  "scan_page": [
+   86
+  ],
+  "scan": "main",
+  "uncertain": [
+   "भोक्त्रे: a compact क-ligature with a त्र-like lower hook, read as क्त्र (crop v064z)"
+  ],
+  "notes": [
+   "A stray dot and speck below and after भोक्त्रे (not letters)."
+  ]
  }
 ]
