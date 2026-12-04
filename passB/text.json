@@ -1426,5 +1426,55 @@
   "notes": [
    "sic: नमोस्तु printed without avagraha."
   ]
+ },
+ {
+  "n": 110,
+  "printed_number": 108,
+  "kind": "verse",
+  "deva": "कृत्रिमापि भवद्भक्ति-\nरकृत्रिमफलोदया ।\nनिश्छद्मा चेद्भवेदेषा\nकिंफलेति त्वयोच्यताम् ॥ १०८ ॥",
+  "scan_page": [
+   118
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 111,
+  "printed_number": 109,
+  "kind": "verse",
+  "deva": "तच्चक्षुरीक्ष्यसे येन\nसा गतिर्गम्यसे यया ।\nफलं तदज जातं य-\nत्त्वत्कथाकल्पपादपात् ॥ १०९ ॥",
+  "scan_page": [
+   119
+  ],
+  "scan": "main",
+  "uncertain": [
+   "त्त्वत्कथा: the first conjunct of the last line is read as त्त्व (त with lower loop joined to व); the ink is heavy"
+  ],
+  "notes": []
+ },
+ {
+  "n": 112,
+  "printed_number": 110,
+  "kind": "verse",
+  "deva": "श्रेयसा श्रेय एवैत-\nदुपरि त्वयि या स्थितिः ।\nतदन्तरायहृतये\nत्वमीश शरणं मम ॥ ११० ॥",
+  "scan_page": [
+   120
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 113,
+  "printed_number": 111,
+  "kind": "verse",
+  "deva": "अहो स्वादुतमः शर्व-\nसेवाशंसासुधारसः ।\nकुत्र कालकलामात्रे\nन यो नवनवायते ॥ १११ ॥",
+  "scan_page": [
+   121
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
  }
 ]
