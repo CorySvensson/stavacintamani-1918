@@ -384,5 +384,70 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 30,
+  "printed_number": 29,
+  "kind": "verse",
+  "deva": "श्रीरत्नामृतलाभाय\nक्लिष्टं यत्र न कैः सुरैः ।\nतत्क्षीरोददमैश्वर्यं\nतवैव सहजं विभो ॥ २९ ॥",
+  "scan_page": [
+   51
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 31,
+  "printed_number": 30,
+  "kind": "verse",
+  "deva": "नमो भक्त्या नृणां मुक्त्यै\nभवते भव तेऽवते ।\nस्मृत्या नुत्या च ददते\nशंभवे शं भवेऽभवे ॥ ३० ॥",
+  "scan_page": [
+   52
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 32,
+  "printed_number": 31,
+  "kind": "verse",
+  "deva": "सर्वज्ञः सर्वकृत्सर्व-\nमसीति ज्ञानशालिनाम् ।\nवेद्यं किं कर्म वा नाथ\nनानन्त्याय त्वयार्प्यते ॥ ३१ ॥",
+  "scan_page": [
+   53
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "त्वयार्प्यते: the ā-stroke of या is broken in the type, no separate sign (crop v031z)."
+  ]
+ },
+ {
+  "n": 33,
+  "printed_number": 32,
+  "kind": "verse",
+  "deva": "इच्छाया एव यस्येयत्\nफलं लोकत्रयात्मकम् ।\nतस्य ते नाथ कार्याणां\nको वेत्ति कियती गतिः ॥३२॥",
+  "scan_page": [
+   54
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 34,
+  "printed_number": 33,
+  "kind": "verse",
+  "deva": "ब्रह्मादयोऽपि तद्यस्य\nकर्मसोपानमालया ।\nउपर्युपरि धावन्ति\nलब्धुं धाम नमामि तम् ॥३३॥",
+  "scan_page": [
+   54
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "ब्रह्मादयो: full द (with its tail) followed by यो, no virāma (crop v033z).",
+   "No space between तम् and the double daṇḍa."
+  ]
  }
 ]
