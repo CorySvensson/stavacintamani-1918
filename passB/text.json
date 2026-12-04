@@ -696,5 +696,58 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 54,
+  "printed_number": 52,
+  "kind": "verse",
+  "deva": "किमशक्तः करोमीति\nसर्वत्रानध्यवस्यतः ।\nसर्वानुग्राहिका शक्तिः\nशाङ्करी शरणं मम ॥ ५२ ॥",
+  "scan_page": [
+   75
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 55,
+  "printed_number": 53,
+  "kind": "verse",
+  "deva": "गुणातीतस्य निर्दिष्ट-\nनिःशेषातिशयात्मनः ।\nलभ्यते भव कुत्रांशे\nपरः प्रतिनिधिस्तव ॥ ५३ ॥",
+  "scan_page": [
+   76
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Line-end hyphen after निर्दिष्ट printed short and raised.",
+   "A thin space after निः as printed; read as one word."
+  ]
+ },
+ {
+  "n": 56,
+  "printed_number": 54,
+  "kind": "verse",
+  "deva": "निर्द्वन्द्वे निरुपाधौ च\nत्वय्यात्मनि सति प्रभो ।\nवयं वञ्च्यामहेऽद्यापि\nमाययामेयया तव ॥ ५४ ॥",
+  "scan_page": [
+   77
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 57,
+  "printed_number": 55,
+  "kind": "verse",
+  "deva": "अणिमादिगुणावाप्तिः\nसदैश्वर्यं भवत्तयः ।\nअमी भव भवद्भक्ति-\nकल्पपादपपल्लवाः ॥ ५५ ॥",
+  "scan_page": [
+   78
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "भवत्तयः: the त्त form (त with the lower loop, as in यावदुत्तर), not त्व (crop v056z)."
+  ]
  }
 ]
