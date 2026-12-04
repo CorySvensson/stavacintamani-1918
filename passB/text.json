@@ -1526,5 +1526,44 @@
   "scan": "main",
   "uncertain": [],
   "notes": []
+ },
+ {
+  "n": 118,
+  "printed_number": 116,
+  "kind": "verse",
+  "deva": "शुभाशुभस्य सर्वस्य\nस्वयं कर्ता भवानपि ।\nभवद्भक्तिस्तु जननी\nशुभस्यैवेश केवलम् ॥ ११६ ॥",
+  "scan_page": [
+   126
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 119,
+  "printed_number": 117,
+  "kind": "verse",
+  "deva": "प्रसन्ने मनसि स्वामि-\nन्किं त्वं निविशसे किमु ।\nत्वत्प्रवेशात्प्रसीदेत्त-\nदिति दोलायते जनः ॥ ११७ ॥",
+  "scan_page": [
+   127
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": []
+ },
+ {
+  "n": 120,
+  "printed_number": 118,
+  "kind": "verse",
+  "deva": "निश्चयः पुनरेषोऽत्र\nत्वदधिष्ठानमेव हि ।\nप्रसादो मनसः स्वामिन्\nसा सिद्धिस्तत्परं पदम् ॥ ११८ ॥",
+  "scan_page": [
+   127
+  ],
+  "scan": "main",
+  "uncertain": [],
+  "notes": [
+   "Below this verse, set flush right, the label ( युगलम् ) marks verses ११७-११८ as a pair; recorded here, not in deva.",
+   "त्वदधिष्ठान: the stem after द is the i-sign of धि."
+  ]
  }
 ]
